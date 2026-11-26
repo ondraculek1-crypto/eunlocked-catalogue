@@ -1,0 +1,1 @@
+import {syncCatalogue} from './lib/sync.mjs';const s=await syncCatalogue();console.log(JSON.stringify({records:s.opportunities.length,lastAttemptAt:s.lastAttemptAt,errors:s.errors},null,2));if(!s.lastSuccessAt||s.lastSuccessAt!==s.lastAttemptAt)process.exitCode=1;

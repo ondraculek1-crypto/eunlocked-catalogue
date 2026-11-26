@@ -1,0 +1,1730 @@
+{
+  "version": 1,
+  "opportunities": [
+    {
+      "id": "ccbe-legal-2027",
+      "title": [
+        "Právní stáž — Legal Policy Intern",
+        "Legal Policy Intern"
+      ],
+      "org": "CCBE",
+      "city": "Brussels",
+      "country": "Belgium",
+      "type": "internship",
+      "field": "policy",
+      "language": "English",
+      "requiredLanguages": [
+        "English",
+        "French"
+      ],
+      "paid": true,
+      "remote": false,
+      "workMode": [
+        "Brusel; režim práce ověř u CCBE",
+        "Brussels; confirm working arrangements with CCBE"
+      ],
+      "skills": [
+        "research",
+        "writing"
+      ],
+      "date": "2026-12-02",
+      "duration": "6",
+      "start": [
+        "Leden 2027",
+        "January 2027"
+      ],
+      "pay": [
+        "1 200 EUR měsíčně; případný příspěvek na dopravu",
+        "EUR 1,200/month; possible transport reimbursement"
+      ],
+      "languageDetails": [
+        "Výborná angličtina nebo francouzština a pracovní znalost druhého jazyka",
+        "Proficiency in English or French and working knowledge of the other"
+      ],
+      "eligibility": [
+        "Právní vzdělání a znalost EU práva; oprávnění pracovat v EU.",
+        "Law background and EU-law knowledge; legal right to work in the EU."
+      ],
+      "application": [
+        "Krátké CV a jednostránkový motivační dopis e-mailem dle oficiální výzvy.",
+        "Short CV and one-page cover letter by email as specified in the official call."
+      ],
+      "level": [
+        "Právně zaměřená stáž",
+        "Law-focused internship"
+      ],
+      "description": [
+        "Podpora právního týmu, výborů a pracovních skupin evropských advokátních komor. Plný úvazek na šest měsíců.",
+        "Support legal affairs, committees and working groups of Europe’s bar associations. A full-time, six-month internship."
+      ],
+      "sourceUrl": "https://www.ccbe.eu/jobs/",
+      "sourceName": "CCBE · Jobs",
+      "checkedAt": "2026-11-26",
+      "demo": false,
+      "deadlineAt": "2026-12-02T22:59:59.000Z",
+      "deadlineNote": [
+        "Termín z oficiálního zdroje: 2 December 2026",
+        "Deadline from the official source: 2 December 2026"
+      ],
+      "sourceClosed": false,
+      "sourceCheckedAt": "2026-11-26T10:26:00.127Z",
+      "fetchError": null
+    },
+    {
+      "id": "eca-standard-2027",
+      "title": [
+        "Standardní stáž u Evropského účetního dvora",
+        "European Court of Auditors — Standard Traineeship"
+      ],
+      "org": "European Court of Auditors",
+      "city": "Luxembourg",
+      "country": "Luxembourg",
+      "type": "internship",
+      "field": "policy",
+      "language": "English",
+      "paid": true,
+      "remote": false,
+      "workMode": [
+        "Lucemburk; podrobnosti v oficiální výzvě",
+        "Luxembourg; see the official call for arrangements"
+      ],
+      "skills": [
+        "research",
+        "data"
+      ],
+      "date": "2026-11-30",
+      "deadlineAt": "2026-11-30T22:59:00.000Z",
+      "deadlineNote": [
+        "Přesný termín z veřejných dat ECA: 2026-11-30T22:59:00Z",
+        "Exact cutoff from ECA public data: 2026-11-30T22:59:00Z"
+      ],
+      "duration": "6",
+      "start": [
+        "1. dubna 2027",
+        "1 April 2027"
+      ],
+      "pay": [
+        "2 000 EUR měsíčně; výjimky při jiném příspěvku viz zdroj",
+        "EUR 2,000/month; exceptions for other allowances in the source"
+      ],
+      "languageDetails": [
+        "Dva jazyky EU; pracovní jazyk angličtina nebo francouzština dle podmínek ECA",
+        "Two EU languages; working English or French under ECA requirements"
+      ],
+      "eligibility": [
+        "Zpravidla občanství EU, dokončené alespoň tříleté VŠ studium; omezení předchozí práce/stáže v EU institucích.",
+        "Normally EU citizenship and a completed university degree of at least three years; restrictions on prior EU-institution work or traineeships."
+      ],
+      "application": [
+        "Online formulář u otevřeného náboru na stránce ECA.",
+        "Online form for the open session on ECA’s website."
+      ],
+      "level": [
+        "Pro absolventy",
+        "For graduates"
+      ],
+      "description": [
+        "Šestiměsíční praxe v auditu nebo podpůrných útvarech instituce EU. Konkrétní zařazení závisí na výběru ECA.",
+        "Six months in audit or support departments at an EU institution. Placement depends on ECA selection."
+      ],
+      "sourceUrl": "https://eca.europa.eu/en/traineeships",
+      "sourceName": "ECA · Traineeships",
+      "checkedAt": "2026-11-26",
+      "sourceNote": null,
+      "demo": false,
+      "fetchError": null,
+      "machineSourceUrl": "https://eca.europa.eu/_api/web/lists/getbytitle('Traineeship%20Session')/items",
+      "sourceClosed": false,
+      "sourceCheckedAt": "2026-11-26T10:26:00.127Z"
+    },
+    {
+      "id": "eca-ai-2027",
+      "title": [
+        "Stáž v umělé inteligenci — ECA",
+        "ECA — Artificial Intelligence Traineeship"
+      ],
+      "org": "European Court of Auditors",
+      "city": "Luxembourg",
+      "country": "Luxembourg",
+      "type": "internship",
+      "field": "technology",
+      "language": "English",
+      "paid": true,
+      "remote": true,
+      "workMode": [
+        "Lucemburk; možnost telework dle pravidel ECA",
+        "Luxembourg; telework subject to ECA rules"
+      ],
+      "skills": [
+        "python",
+        "data"
+      ],
+      "date": "2026-11-30",
+      "deadlineAt": "2026-11-30T22:59:59.000Z",
+      "deadlineNote": [
+        "Termín z oficiálního zdroje: 30 November 2026",
+        "Deadline from the official source: 30 November 2026"
+      ],
+      "duration": "6",
+      "start": [
+        "Duben 2027",
+        "April 2027"
+      ],
+      "pay": [
+        "2 500 EUR měsíčně; jiný příspěvek se odečítá",
+        "EUR 2,500/month; other allowances are deducted"
+      ],
+      "languageDetails": [
+        "Angličtina nejméně C1; další jazyk EU dle výzvy",
+        "English at least C1; another EU language under the call"
+      ],
+      "eligibility": [
+        "Občanství EU (výjimky dle výzvy), relevantní VŠ titul nebo doktorandské studium; AI dovednosti a omezení předchozí zkušenosti v EU institucích.",
+        "EU citizenship (exceptions in the call), relevant degree or doctoral studies; AI skills and restrictions on prior EU-institution experience."
+      ],
+      "application": [
+        "CV, motivační a doporučující dopis; e-mail je uveden ve výzvě.",
+        "CV, cover letter and recommendation letter; the submission email is in the call."
+      ],
+      "level": [
+        "Pro absolventy / doktorandy",
+        "For graduates / doctoral students"
+      ],
+      "description": [
+        "Práce s AI a daty pro potřeby veřejného auditu. Šest měsíců, s možností prodloužení nejvýše o dalších šest.",
+        "Apply AI and data methods to public audit. Six months, potentially renewable for up to six more."
+      ],
+      "sourceUrl": "https://eca.europa.eu/ContentPagesDocuments/Traineeships/Traineeship_in_AI_Call-OR.pdf",
+      "sourceName": "ECA · AI traineeship call (PDF)",
+      "checkedAt": "2026-11-26",
+      "demo": false,
+      "fetchError": null,
+      "sourceClosed": false,
+      "sourceCheckedAt": "2026-11-26T10:26:00.127Z"
+    },
+    {
+      "id": "cemr-project-2026",
+      "title": [
+        "Projektový pracovník — inkluze a místní demokracie",
+        "Project Officer — Inclusive Societies and Local Democracy"
+      ],
+      "org": "Council of European Municipalities and Regions",
+      "city": "Brussels",
+      "country": "Belgium",
+      "type": "job",
+      "field": "policy",
+      "language": "English",
+      "paid": true,
+      "remote": true,
+      "workMode": [
+        "Brusel; teleworking policy dle zaměstnavatele",
+        "Brussels; employer teleworking policy applies"
+      ],
+      "skills": [
+        "communication",
+        "teamwork"
+      ],
+      "date": "2026-12-11",
+      "deadlineAt": "2026-12-11T00:00:00+01:00",
+      "deadlineNote": [
+        "Výzva požaduje odeslat před 11. 12. 2026",
+        "The call asks for submission before 11 December 2026"
+      ],
+      "duration": "12",
+      "start": [
+        "Předběžně leden 2027",
+        "Indicatively January 2027"
+      ],
+      "pay": [
+        "Placená pozice; částka neuvedena; úvazek 80 %",
+        "Paid role; amount not specified; 80% working time"
+      ],
+      "languageDetails": [
+        "Angličtina; pracovní francouzština je výhodou",
+        "English; working French is an asset"
+      ],
+      "eligibility": [
+        "Relevantní magisterský titul a nejméně tři roky projektové praxe. Nejde o absolventskou pozici.",
+        "Relevant master’s degree and at least three years of project experience. Not an entry-level role."
+      ],
+      "application": [
+        "CV a motivační dopis e-mailem dle oficiální výzvy.",
+        "CV and cover letter by email as specified in the official call."
+      ],
+      "level": [
+        "Praxe nejméně 3 roky",
+        "At least 3 years’ experience"
+      ],
+      "description": [
+        "Koordinace projektů sociální inkluze a místní demokracie. Roční smlouva na 80 % úvazku; vznik smlouvy závisí na schválení financování.",
+        "Coordinate inclusion and local-democracy projects. One-year, 80%-time contract; employment is conditional on funding approval."
+      ],
+      "sourceUrl": "https://ccre-cemr.org/wp-content/uploads/2026/11/Project-Officer-Inclusive-Societies-and-Local-Democracy.pdf",
+      "sourceName": "CEMR · Vacancy notice (PDF)",
+      "checkedAt": "2026-11-26",
+      "demo": false,
+      "sourceClosed": false,
+      "sourceCheckedAt": "2026-11-26T10:26:00.127Z",
+      "fetchError": null
+    },
+    {
+      "id": "ec-intpa-351789",
+      "title": [
+        "Policy Officer — udržitelné finance",
+        "Policy Officer — Sustainable Finance"
+      ],
+      "org": "European Commission",
+      "city": "Brussels",
+      "country": "Belgium",
+      "type": "job",
+      "field": "business",
+      "language": "English",
+      "requiredLanguages": [
+        "English",
+        "Spanish"
+      ],
+      "paid": true,
+      "remote": false,
+      "workMode": [
+        "Brusel; pracovní režim ve zdroji neuveden",
+        "Brussels; working arrangement not specified"
+      ],
+      "skills": [
+        "research",
+        "communication"
+      ],
+      "date": "2026-12-09",
+      "deadlineAt": "2026-12-09T11:00:00.000Z",
+      "deadlineNote": [
+        "Termín z oficiálního zdroje: 9 December 2026, 12:00 (CET)",
+        "Deadline from the official source: 9 December 2026, 12:00 (CET)"
+      ],
+      "duration": null,
+      "start": [
+        "Neuvedeno",
+        "Not specified"
+      ],
+      "pay": [
+        "Smluvní zaměstnanec FG IV; konkrétní částka neuvedena",
+        "Contract staff FG IV; specific amount not stated"
+      ],
+      "languageDetails": [
+        "Výborná angličtina a španělština; francouzština výhodou",
+        "Excellent English and Spanish; French is an asset"
+      ],
+      "eligibility": [
+        "Silné finanční zázemí a znalost udržitelných financí; úplnou způsobilost ověř v pravidlech náboru FG IV.",
+        "Strong finance background and sustainable-finance expertise; check full eligibility under FG IV recruitment rules."
+      ],
+      "application": [
+        "Europass CV a vyplněný formulář v jednom PDF; odeslání dle výzvy EC-2026-INTPA-351789.",
+        "Europass CV and completed application form in one PDF; follow call EC-2026-INTPA-351789."
+      ],
+      "level": [
+        "Odborná pozice FG IV",
+        "Specialist role FG IV"
+      ],
+      "description": [
+        "Analýzy a návrhy politik udržitelných financí v DG INTPA. Odborná práce s finančními nástroji a mezinárodními partnery.",
+        "Analyse and develop sustainable-finance policy at DG INTPA, working with financial instruments and international partners."
+      ],
+      "sourceUrl": "https://eu-careers.europa.eu/jobs/policy-officer-20_en",
+      "sourceName": "EU Careers · EC-2026-INTPA-351789",
+      "additionalSource": "https://eu-careers.europa.eu/document/download/023bd7f6-e5cc-4562-aca0-c61d4cc033f9_en?filename=EC+2026+INTPA+351789_VN_0.pdf",
+      "checkedAt": "2026-11-26",
+      "demo": false,
+      "reference": "EC-2026-INTPA-351789",
+      "location": "Brussels, Belgium",
+      "contract": "Contract staff",
+      "sourceClosed": false,
+      "sourceCheckedAt": "2026-11-26T10:26:00.127Z",
+      "fetchError": null,
+      "jobTitle": "Policy Officer"
+    },
+    {
+      "id": "rss-241f80337e9174e8",
+      "demo": false,
+      "automatic": true,
+      "title": [
+        "Assistant - Financial and Accounting",
+        "Assistant - Financial and Accounting"
+      ],
+      "org": "SESAR 3 Joint Undertaking",
+      "city": "Brussels",
+      "country": "Belgium",
+      "type": "job",
+      "field": "other",
+      "language": "Not specified",
+      "paid": null,
+      "remote": null,
+      "skills": [],
+      "duration": null,
+      "start": [
+        "Viz oficiální výzva",
+        "See official call"
+      ],
+      "pay": [
+        "Částka neuvedena v přebíraných metadatech",
+        "Amount not specified in imported metadata"
+      ],
+      "languageDetails": [
+        "Ověř jazyky a úrovně v úplné výzvě",
+        "Check languages and levels in the full call"
+      ],
+      "eligibility": [
+        "Automaticky převzatý záznam. Úplnou způsobilost ověř v oficiální výzvě.",
+        "Automatically imported record. Verify full eligibility in the official call."
+      ],
+      "application": [
+        "Postupuj podle oficiální stránky; nic se neodesílá z EUnlocked.",
+        "Follow the official page; nothing is submitted through EUnlocked."
+      ],
+      "level": [
+        "Temporary staff",
+        "Temporary staff"
+      ],
+      "workMode": [
+        "Režim práce ověř u organizátora",
+        "Confirm working arrangements with the organiser"
+      ],
+      "description": [
+        "Oficiální pozice VN227 u SESAR 3 Joint Undertaking, Brussels, Belgium. Podrobnosti a přihlášení jsou v původní výzvě.",
+        "Official vacancy VN227 at SESAR 3 Joint Undertaking, Brussels, Belgium. Read the original call for details and application instructions."
+      ],
+      "sourceUrl": "https://eu-careers.europa.eu/jobs/assistant-0_en",
+      "sourceName": "EU Careers · VN227",
+      "checkedAt": "2026-11-26",
+      "sourceCheckedAt": "2026-11-26T10:26:00.127Z",
+      "reference": "VN227",
+      "location": "Brussels, Belgium",
+      "contract": "Temporary staff",
+      "date": "2027-01-11",
+      "deadlineAt": "2027-01-11T13:00:00.000Z",
+      "deadlineNote": [
+        "Termín z oficiálního zdroje: 11 January 2027, 14:00 (CET)",
+        "Deadline from the official source: 11 January 2027, 14:00 (CET)"
+      ],
+      "jobTitle": "Assistant - Financial and Accounting",
+      "sourceClosed": false,
+      "fetchError": null
+    },
+    {
+      "id": "rss-e019b68e36cd07a0",
+      "demo": false,
+      "automatic": true,
+      "title": [
+        "Agent - Technical - EURL ECVAM in vitro methods facility",
+        "Agent - Technical - EURL ECVAM in vitro methods facility"
+      ],
+      "org": "European Commission",
+      "city": "Ispra",
+      "country": "Italy",
+      "type": "job",
+      "field": "other",
+      "language": "Not specified",
+      "paid": null,
+      "remote": null,
+      "skills": [],
+      "duration": null,
+      "start": [
+        "Viz oficiální výzva",
+        "See official call"
+      ],
+      "pay": [
+        "Částka neuvedena v přebíraných metadatech",
+        "Amount not specified in imported metadata"
+      ],
+      "languageDetails": [
+        "Ověř jazyky a úrovně v úplné výzvě",
+        "Check languages and levels in the full call"
+      ],
+      "eligibility": [
+        "Automaticky převzatý záznam. Úplnou způsobilost ověř v oficiální výzvě.",
+        "Automatically imported record. Verify full eligibility in the official call."
+      ],
+      "application": [
+        "Postupuj podle oficiální stránky; nic se neodesílá z EUnlocked.",
+        "Follow the official page; nothing is submitted through EUnlocked."
+      ],
+      "level": [
+        "Contract staff",
+        "Contract staff"
+      ],
+      "workMode": [
+        "Režim práce ověř u organizátora",
+        "Confirm working arrangements with the organiser"
+      ],
+      "description": [
+        "Oficiální pozice EC-2026-JRC-531319 u European Commission, Ispra, Italy. Podrobnosti a přihlášení jsou v původní výzvě.",
+        "Official vacancy EC-2026-JRC-531319 at European Commission, Ispra, Italy. Read the original call for details and application instructions."
+      ],
+      "sourceUrl": "https://eu-careers.europa.eu/jobs/agent_en",
+      "sourceName": "EU Careers · EC-2026-JRC-531319",
+      "checkedAt": "2026-11-26",
+      "sourceCheckedAt": "2026-11-26T10:26:00.127Z",
+      "reference": "EC-2026-JRC-531319",
+      "location": "Ispra, Italy",
+      "contract": "Contract staff",
+      "date": "2026-12-10",
+      "deadlineAt": "2026-12-10T11:00:00.000Z",
+      "deadlineNote": [
+        "Termín z oficiálního zdroje: 10 December 2026, 12:00 (CET)",
+        "Deadline from the official source: 10 December 2026, 12:00 (CET)"
+      ],
+      "jobTitle": "Agent - Technical - EURL ECVAM in vitro methods facility",
+      "sourceClosed": false,
+      "fetchError": null
+    },
+    {
+      "id": "rss-874bf20e5bb3ae3c",
+      "demo": false,
+      "automatic": true,
+      "title": [
+        "Project officer - Scientist - Exploratory Research Project - MOSAIC",
+        "Project officer - Scientist - Exploratory Research Project - MOSAIC"
+      ],
+      "org": "European Commission",
+      "city": "Seville",
+      "country": "Spain",
+      "type": "job",
+      "field": "other",
+      "language": "Not specified",
+      "paid": null,
+      "remote": null,
+      "skills": [],
+      "duration": null,
+      "start": [
+        "Viz oficiální výzva",
+        "See official call"
+      ],
+      "pay": [
+        "Částka neuvedena v přebíraných metadatech",
+        "Amount not specified in imported metadata"
+      ],
+      "languageDetails": [
+        "Ověř jazyky a úrovně v úplné výzvě",
+        "Check languages and levels in the full call"
+      ],
+      "eligibility": [
+        "Automaticky převzatý záznam. Úplnou způsobilost ověř v oficiální výzvě.",
+        "Automatically imported record. Verify full eligibility in the official call."
+      ],
+      "application": [
+        "Postupuj podle oficiální stránky; nic se neodesílá z EUnlocked.",
+        "Follow the official page; nothing is submitted through EUnlocked."
+      ],
+      "level": [
+        "Contract staff",
+        "Contract staff"
+      ],
+      "workMode": [
+        "Režim práce ověř u organizátora",
+        "Confirm working arrangements with the organiser"
+      ],
+      "description": [
+        "Oficiální pozice EC-2026-JRC-529521 u European Commission, Seville, Spain. Podrobnosti a přihlášení jsou v původní výzvě.",
+        "Official vacancy EC-2026-JRC-529521 at European Commission, Seville, Spain. Read the original call for details and application instructions."
+      ],
+      "sourceUrl": "https://eu-careers.europa.eu/jobs/project-officer-13_en",
+      "sourceName": "EU Careers · EC-2026-JRC-529521",
+      "checkedAt": "2026-11-26",
+      "sourceCheckedAt": "2026-11-26T10:26:00.127Z",
+      "reference": "EC-2026-JRC-529521",
+      "location": "Seville, Spain",
+      "contract": "Contract staff",
+      "date": "2026-12-14",
+      "deadlineAt": "2026-12-14T11:00:00.000Z",
+      "deadlineNote": [
+        "Termín z oficiálního zdroje: 14 December 2026, 12:00 (CET)",
+        "Deadline from the official source: 14 December 2026, 12:00 (CET)"
+      ],
+      "jobTitle": "Project officer - Scientist - Exploratory Research Project - MOSAIC",
+      "sourceClosed": false,
+      "fetchError": null
+    },
+    {
+      "id": "rss-543834f93540481f",
+      "demo": false,
+      "automatic": true,
+      "title": [
+        "Project officer - Scientist - Exploratory Research Project GEO-SCAI",
+        "Project officer - Scientist - Exploratory Research Project GEO-SCAI"
+      ],
+      "org": "European Commission",
+      "city": "Seville",
+      "country": "Spain",
+      "type": "job",
+      "field": "other",
+      "language": "Not specified",
+      "paid": null,
+      "remote": null,
+      "skills": [],
+      "duration": null,
+      "start": [
+        "Viz oficiální výzva",
+        "See official call"
+      ],
+      "pay": [
+        "Částka neuvedena v přebíraných metadatech",
+        "Amount not specified in imported metadata"
+      ],
+      "languageDetails": [
+        "Ověř jazyky a úrovně v úplné výzvě",
+        "Check languages and levels in the full call"
+      ],
+      "eligibility": [
+        "Automaticky převzatý záznam. Úplnou způsobilost ověř v oficiální výzvě.",
+        "Automatically imported record. Verify full eligibility in the official call."
+      ],
+      "application": [
+        "Postupuj podle oficiální stránky; nic se neodesílá z EUnlocked.",
+        "Follow the official page; nothing is submitted through EUnlocked."
+      ],
+      "level": [
+        "Contract staff",
+        "Contract staff"
+      ],
+      "workMode": [
+        "Režim práce ověř u organizátora",
+        "Confirm working arrangements with the organiser"
+      ],
+      "description": [
+        "Oficiální pozice EC-2026-JRC-529520 u European Commission, Seville, Spain. Podrobnosti a přihlášení jsou v původní výzvě.",
+        "Official vacancy EC-2026-JRC-529520 at European Commission, Seville, Spain. Read the original call for details and application instructions."
+      ],
+      "sourceUrl": "https://eu-careers.europa.eu/jobs/project-officer-12_en",
+      "sourceName": "EU Careers · EC-2026-JRC-529520",
+      "checkedAt": "2026-11-26",
+      "sourceCheckedAt": "2026-11-26T10:26:00.127Z",
+      "reference": "EC-2026-JRC-529520",
+      "location": "Seville, Spain",
+      "contract": "Contract staff",
+      "date": "2026-12-14",
+      "deadlineAt": "2026-12-14T11:00:00.000Z",
+      "deadlineNote": [
+        "Termín z oficiálního zdroje: 14 December 2026, 12:00 (CET)",
+        "Deadline from the official source: 14 December 2026, 12:00 (CET)"
+      ],
+      "jobTitle": "Project officer - Scientist - Exploratory Research Project GEO-SCAI",
+      "sourceClosed": false,
+      "fetchError": null
+    },
+    {
+      "id": "rss-90b13de3aec6d150",
+      "demo": false,
+      "automatic": true,
+      "title": [
+        "Project officer - Scientist - Exploratory Research Project - EQUALS",
+        "Project officer - Scientist - Exploratory Research Project - EQUALS"
+      ],
+      "org": "European Commission",
+      "city": "Seville",
+      "country": "Spain",
+      "type": "job",
+      "field": "other",
+      "language": "Not specified",
+      "paid": null,
+      "remote": null,
+      "skills": [],
+      "duration": null,
+      "start": [
+        "Viz oficiální výzva",
+        "See official call"
+      ],
+      "pay": [
+        "Částka neuvedena v přebíraných metadatech",
+        "Amount not specified in imported metadata"
+      ],
+      "languageDetails": [
+        "Ověř jazyky a úrovně v úplné výzvě",
+        "Check languages and levels in the full call"
+      ],
+      "eligibility": [
+        "Automaticky převzatý záznam. Úplnou způsobilost ověř v oficiální výzvě.",
+        "Automatically imported record. Verify full eligibility in the official call."
+      ],
+      "application": [
+        "Postupuj podle oficiální stránky; nic se neodesílá z EUnlocked.",
+        "Follow the official page; nothing is submitted through EUnlocked."
+      ],
+      "level": [
+        "Contract staff",
+        "Contract staff"
+      ],
+      "workMode": [
+        "Režim práce ověř u organizátora",
+        "Confirm working arrangements with the organiser"
+      ],
+      "description": [
+        "Oficiální pozice EC-2026-JRC-529519 u European Commission, Seville, Spain. Podrobnosti a přihlášení jsou v původní výzvě.",
+        "Official vacancy EC-2026-JRC-529519 at European Commission, Seville, Spain. Read the original call for details and application instructions."
+      ],
+      "sourceUrl": "https://eu-careers.europa.eu/jobs/project-officer-11_en",
+      "sourceName": "EU Careers · EC-2026-JRC-529519",
+      "checkedAt": "2026-11-26",
+      "sourceCheckedAt": "2026-11-26T10:26:00.127Z",
+      "reference": "EC-2026-JRC-529519",
+      "location": "Seville, Spain",
+      "contract": "Contract staff",
+      "date": "2026-12-14",
+      "deadlineAt": "2026-12-14T11:00:00.000Z",
+      "deadlineNote": [
+        "Termín z oficiálního zdroje: 14 December 2026, 12:00 (CET)",
+        "Deadline from the official source: 14 December 2026, 12:00 (CET)"
+      ],
+      "jobTitle": "Project officer - Scientist - Exploratory Research Project - EQUALS",
+      "sourceClosed": false,
+      "fetchError": null
+    },
+    {
+      "id": "rss-10c4c501055de761",
+      "demo": false,
+      "automatic": true,
+      "title": [
+        "Project officer - Scientist - Exploratory Research Project - ATOMs",
+        "Project officer - Scientist - Exploratory Research Project - ATOMs"
+      ],
+      "org": "European Commission",
+      "city": "Ispra",
+      "country": "Italy",
+      "type": "job",
+      "field": "other",
+      "language": "Not specified",
+      "paid": null,
+      "remote": null,
+      "skills": [],
+      "duration": null,
+      "start": [
+        "Viz oficiální výzva",
+        "See official call"
+      ],
+      "pay": [
+        "Částka neuvedena v přebíraných metadatech",
+        "Amount not specified in imported metadata"
+      ],
+      "languageDetails": [
+        "Ověř jazyky a úrovně v úplné výzvě",
+        "Check languages and levels in the full call"
+      ],
+      "eligibility": [
+        "Automaticky převzatý záznam. Úplnou způsobilost ověř v oficiální výzvě.",
+        "Automatically imported record. Verify full eligibility in the official call."
+      ],
+      "application": [
+        "Postupuj podle oficiální stránky; nic se neodesílá z EUnlocked.",
+        "Follow the official page; nothing is submitted through EUnlocked."
+      ],
+      "level": [
+        "Contract staff",
+        "Contract staff"
+      ],
+      "workMode": [
+        "Režim práce ověř u organizátora",
+        "Confirm working arrangements with the organiser"
+      ],
+      "description": [
+        "Oficiální pozice EC-2026-JRC-529518 u European Commission, Ispra, Italy. Podrobnosti a přihlášení jsou v původní výzvě.",
+        "Official vacancy EC-2026-JRC-529518 at European Commission, Ispra, Italy. Read the original call for details and application instructions."
+      ],
+      "sourceUrl": "https://eu-careers.europa.eu/jobs/project-officer-10_en",
+      "sourceName": "EU Careers · EC-2026-JRC-529518",
+      "checkedAt": "2026-11-26",
+      "sourceCheckedAt": "2026-11-26T10:26:00.127Z",
+      "reference": "EC-2026-JRC-529518",
+      "location": "Ispra, Italy",
+      "contract": "Contract staff",
+      "date": "2026-12-14",
+      "deadlineAt": "2026-12-14T11:00:00.000Z",
+      "deadlineNote": [
+        "Termín z oficiálního zdroje: 14 December 2026, 12:00 (CET)",
+        "Deadline from the official source: 14 December 2026, 12:00 (CET)"
+      ],
+      "jobTitle": "Project officer - Scientist - Exploratory Research Project - ATOMs",
+      "sourceClosed": false,
+      "fetchError": null
+    },
+    {
+      "id": "rss-15c86d63aef977e0",
+      "demo": false,
+      "automatic": true,
+      "title": [
+        "Project officer - Scientist - Exploratory Research Project - CAPTURE",
+        "Project officer - Scientist - Exploratory Research Project - CAPTURE"
+      ],
+      "org": "European Commission",
+      "city": "Ispra",
+      "country": "Italy",
+      "type": "job",
+      "field": "other",
+      "language": "Not specified",
+      "paid": null,
+      "remote": null,
+      "skills": [],
+      "duration": null,
+      "start": [
+        "Viz oficiální výzva",
+        "See official call"
+      ],
+      "pay": [
+        "Částka neuvedena v přebíraných metadatech",
+        "Amount not specified in imported metadata"
+      ],
+      "languageDetails": [
+        "Ověř jazyky a úrovně v úplné výzvě",
+        "Check languages and levels in the full call"
+      ],
+      "eligibility": [
+        "Automaticky převzatý záznam. Úplnou způsobilost ověř v oficiální výzvě.",
+        "Automatically imported record. Verify full eligibility in the official call."
+      ],
+      "application": [
+        "Postupuj podle oficiální stránky; nic se neodesílá z EUnlocked.",
+        "Follow the official page; nothing is submitted through EUnlocked."
+      ],
+      "level": [
+        "Contract staff",
+        "Contract staff"
+      ],
+      "workMode": [
+        "Režim práce ověř u organizátora",
+        "Confirm working arrangements with the organiser"
+      ],
+      "description": [
+        "Oficiální pozice EC-2026-JRC-529516 u European Commission, Ispra, Italy. Podrobnosti a přihlášení jsou v původní výzvě.",
+        "Official vacancy EC-2026-JRC-529516 at European Commission, Ispra, Italy. Read the original call for details and application instructions."
+      ],
+      "sourceUrl": "https://eu-careers.europa.eu/jobs/project-officer-9_en",
+      "sourceName": "EU Careers · EC-2026-JRC-529516",
+      "checkedAt": "2026-11-26",
+      "sourceCheckedAt": "2026-11-26T10:26:00.127Z",
+      "reference": "EC-2026-JRC-529516",
+      "location": "Ispra, Italy",
+      "contract": "Contract staff",
+      "date": "2027-01-16",
+      "deadlineAt": "2027-01-16T11:00:00.000Z",
+      "deadlineNote": [
+        "Termín z oficiálního zdroje: 16 January 2027, 12:00 (CET)",
+        "Deadline from the official source: 16 January 2027, 12:00 (CET)"
+      ],
+      "jobTitle": "Project officer - Scientist - Exploratory Research Project - CAPTURE",
+      "sourceClosed": false,
+      "fetchError": null
+    },
+    {
+      "id": "rss-c0a4ea1b7f5416c5",
+      "demo": false,
+      "automatic": true,
+      "title": [
+        "Project officer - Scientist - Exploratory Research Project - WAVE",
+        "Project officer - Scientist - Exploratory Research Project - WAVE"
+      ],
+      "org": "European Commission",
+      "city": "Ispra",
+      "country": "Italy",
+      "type": "job",
+      "field": "other",
+      "language": "Not specified",
+      "paid": null,
+      "remote": null,
+      "skills": [],
+      "duration": null,
+      "start": [
+        "Viz oficiální výzva",
+        "See official call"
+      ],
+      "pay": [
+        "Částka neuvedena v přebíraných metadatech",
+        "Amount not specified in imported metadata"
+      ],
+      "languageDetails": [
+        "Ověř jazyky a úrovně v úplné výzvě",
+        "Check languages and levels in the full call"
+      ],
+      "eligibility": [
+        "Automaticky převzatý záznam. Úplnou způsobilost ověř v oficiální výzvě.",
+        "Automatically imported record. Verify full eligibility in the official call."
+      ],
+      "application": [
+        "Postupuj podle oficiální stránky; nic se neodesílá z EUnlocked.",
+        "Follow the official page; nothing is submitted through EUnlocked."
+      ],
+      "level": [
+        "Contract staff",
+        "Contract staff"
+      ],
+      "workMode": [
+        "Režim práce ověř u organizátora",
+        "Confirm working arrangements with the organiser"
+      ],
+      "description": [
+        "Oficiální pozice EC-2026-JRC-529515 u European Commission, Ispra, Italy. Podrobnosti a přihlášení jsou v původní výzvě.",
+        "Official vacancy EC-2026-JRC-529515 at European Commission, Ispra, Italy. Read the original call for details and application instructions."
+      ],
+      "sourceUrl": "https://eu-careers.europa.eu/jobs/project-officer-8_en",
+      "sourceName": "EU Careers · EC-2026-JRC-529515",
+      "checkedAt": "2026-11-26",
+      "sourceCheckedAt": "2026-11-26T10:26:00.127Z",
+      "reference": "EC-2026-JRC-529515",
+      "location": "Ispra, Italy",
+      "contract": "Contract staff",
+      "date": "2026-12-14",
+      "deadlineAt": "2026-12-14T11:00:00.000Z",
+      "deadlineNote": [
+        "Termín z oficiálního zdroje: 14 December 2026, 12:00 (CET)",
+        "Deadline from the official source: 14 December 2026, 12:00 (CET)"
+      ],
+      "jobTitle": "Project officer - Scientist - Exploratory Research Project - WAVE",
+      "sourceClosed": false,
+      "fetchError": null
+    },
+    {
+      "id": "rss-4be6e2ee29ac0730",
+      "demo": false,
+      "automatic": true,
+      "title": [
+        "Project officer - Scientist - Exploratory Research MICRO-CLEANERs",
+        "Project officer - Scientist - Exploratory Research MICRO-CLEANERs"
+      ],
+      "org": "European Commission",
+      "city": "Ispra",
+      "country": "Italy",
+      "type": "job",
+      "field": "other",
+      "language": "Not specified",
+      "paid": null,
+      "remote": null,
+      "skills": [],
+      "duration": null,
+      "start": [
+        "Viz oficiální výzva",
+        "See official call"
+      ],
+      "pay": [
+        "Částka neuvedena v přebíraných metadatech",
+        "Amount not specified in imported metadata"
+      ],
+      "languageDetails": [
+        "Ověř jazyky a úrovně v úplné výzvě",
+        "Check languages and levels in the full call"
+      ],
+      "eligibility": [
+        "Automaticky převzatý záznam. Úplnou způsobilost ověř v oficiální výzvě.",
+        "Automatically imported record. Verify full eligibility in the official call."
+      ],
+      "application": [
+        "Postupuj podle oficiální stránky; nic se neodesílá z EUnlocked.",
+        "Follow the official page; nothing is submitted through EUnlocked."
+      ],
+      "level": [
+        "Contract staff",
+        "Contract staff"
+      ],
+      "workMode": [
+        "Režim práce ověř u organizátora",
+        "Confirm working arrangements with the organiser"
+      ],
+      "description": [
+        "Oficiální pozice EC-2026-JRC-529514 u European Commission, Ispra, Italy. Podrobnosti a přihlášení jsou v původní výzvě.",
+        "Official vacancy EC-2026-JRC-529514 at European Commission, Ispra, Italy. Read the original call for details and application instructions."
+      ],
+      "sourceUrl": "https://eu-careers.europa.eu/jobs/project-officer-7_en",
+      "sourceName": "EU Careers · EC-2026-JRC-529514",
+      "checkedAt": "2026-11-26",
+      "sourceCheckedAt": "2026-11-26T10:26:00.127Z",
+      "reference": "EC-2026-JRC-529514",
+      "location": "Ispra, Italy",
+      "contract": "Contract staff",
+      "date": "2026-12-14",
+      "deadlineAt": "2026-12-14T11:00:00.000Z",
+      "deadlineNote": [
+        "Termín z oficiálního zdroje: 14 December 2026, 12:00 (CET)",
+        "Deadline from the official source: 14 December 2026, 12:00 (CET)"
+      ],
+      "jobTitle": "Project officer - Scientist - Exploratory Research MICRO-CLEANERs",
+      "sourceClosed": false,
+      "fetchError": null
+    },
+    {
+      "id": "rss-daf65e05e384e90e",
+      "demo": false,
+      "automatic": true,
+      "title": [
+        "Project officer - Scientist - Exploratory Research Project - ASTI",
+        "Project officer - Scientist - Exploratory Research Project - ASTI"
+      ],
+      "org": "European Commission",
+      "city": "Ispra",
+      "country": "Italy",
+      "type": "job",
+      "field": "other",
+      "language": "Not specified",
+      "paid": null,
+      "remote": null,
+      "skills": [],
+      "duration": null,
+      "start": [
+        "Viz oficiální výzva",
+        "See official call"
+      ],
+      "pay": [
+        "Částka neuvedena v přebíraných metadatech",
+        "Amount not specified in imported metadata"
+      ],
+      "languageDetails": [
+        "Ověř jazyky a úrovně v úplné výzvě",
+        "Check languages and levels in the full call"
+      ],
+      "eligibility": [
+        "Automaticky převzatý záznam. Úplnou způsobilost ověř v oficiální výzvě.",
+        "Automatically imported record. Verify full eligibility in the official call."
+      ],
+      "application": [
+        "Postupuj podle oficiální stránky; nic se neodesílá z EUnlocked.",
+        "Follow the official page; nothing is submitted through EUnlocked."
+      ],
+      "level": [
+        "Contract staff",
+        "Contract staff"
+      ],
+      "workMode": [
+        "Režim práce ověř u organizátora",
+        "Confirm working arrangements with the organiser"
+      ],
+      "description": [
+        "Oficiální pozice EC-2026-JRC-529513 u European Commission, Ispra, Italy. Podrobnosti a přihlášení jsou v původní výzvě.",
+        "Official vacancy EC-2026-JRC-529513 at European Commission, Ispra, Italy. Read the original call for details and application instructions."
+      ],
+      "sourceUrl": "https://eu-careers.europa.eu/jobs/project-officer-6_en",
+      "sourceName": "EU Careers · EC-2026-JRC-529513",
+      "checkedAt": "2026-11-26",
+      "sourceCheckedAt": "2026-11-26T10:26:00.127Z",
+      "reference": "EC-2026-JRC-529513",
+      "location": "Ispra, Italy",
+      "contract": "Contract staff",
+      "date": "2026-12-14",
+      "deadlineAt": "2026-12-14T11:00:00.000Z",
+      "deadlineNote": [
+        "Termín z oficiálního zdroje: 14 December 2026, 12:00 (CET)",
+        "Deadline from the official source: 14 December 2026, 12:00 (CET)"
+      ],
+      "jobTitle": "Project officer - Scientist - Exploratory Research Project - ASTI",
+      "sourceClosed": false,
+      "fetchError": null
+    },
+    {
+      "id": "rss-8179925ae72d4fa2",
+      "demo": false,
+      "automatic": true,
+      "title": [
+        "Project officer - Scientist - Exploratory Research Project - CLIMAQ",
+        "Project officer - Scientist - Exploratory Research Project - CLIMAQ"
+      ],
+      "org": "European Commission",
+      "city": "Ispra",
+      "country": "Italy",
+      "type": "job",
+      "field": "other",
+      "language": "Not specified",
+      "paid": null,
+      "remote": null,
+      "skills": [],
+      "duration": null,
+      "start": [
+        "Viz oficiální výzva",
+        "See official call"
+      ],
+      "pay": [
+        "Částka neuvedena v přebíraných metadatech",
+        "Amount not specified in imported metadata"
+      ],
+      "languageDetails": [
+        "Ověř jazyky a úrovně v úplné výzvě",
+        "Check languages and levels in the full call"
+      ],
+      "eligibility": [
+        "Automaticky převzatý záznam. Úplnou způsobilost ověř v oficiální výzvě.",
+        "Automatically imported record. Verify full eligibility in the official call."
+      ],
+      "application": [
+        "Postupuj podle oficiální stránky; nic se neodesílá z EUnlocked.",
+        "Follow the official page; nothing is submitted through EUnlocked."
+      ],
+      "level": [
+        "Contract staff",
+        "Contract staff"
+      ],
+      "workMode": [
+        "Režim práce ověř u organizátora",
+        "Confirm working arrangements with the organiser"
+      ],
+      "description": [
+        "Oficiální pozice EC-2026-JRC-529512 u European Commission, Ispra, Italy. Podrobnosti a přihlášení jsou v původní výzvě.",
+        "Official vacancy EC-2026-JRC-529512 at European Commission, Ispra, Italy. Read the original call for details and application instructions."
+      ],
+      "sourceUrl": "https://eu-careers.europa.eu/jobs/project-officer-5_en",
+      "sourceName": "EU Careers · EC-2026-JRC-529512",
+      "checkedAt": "2026-11-26",
+      "sourceCheckedAt": "2026-11-26T10:26:00.127Z",
+      "reference": "EC-2026-JRC-529512",
+      "location": "Ispra, Italy",
+      "contract": "Contract staff",
+      "jobTitle": "Project officer - Scientist - Exploratory Research Project - CLIMAQ",
+      "date": "2026-12-14",
+      "deadlineAt": "2026-12-14T11:00:00.000Z",
+      "deadlineNote": [
+        "Termín z oficiálního zdroje: 14 December 2026, 12:00 (CET)",
+        "Deadline from the official source: 14 December 2026, 12:00 (CET)"
+      ]
+    },
+    {
+      "id": "rss-9704b509833f0c00",
+      "demo": false,
+      "automatic": true,
+      "title": [
+        "Information Resources Manager",
+        "Information Resources Manager"
+      ],
+      "org": "European Commission",
+      "city": "Brussels",
+      "country": "Belgium",
+      "type": "job",
+      "field": "other",
+      "language": "Not specified",
+      "paid": null,
+      "remote": null,
+      "skills": [],
+      "duration": null,
+      "start": [
+        "Viz oficiální výzva",
+        "See official call"
+      ],
+      "pay": [
+        "Částka neuvedena v přebíraných metadatech",
+        "Amount not specified in imported metadata"
+      ],
+      "languageDetails": [
+        "Ověř jazyky a úrovně v úplné výzvě",
+        "Check languages and levels in the full call"
+      ],
+      "eligibility": [
+        "Automaticky převzatý záznam. Úplnou způsobilost ověř v oficiální výzvě.",
+        "Automatically imported record. Verify full eligibility in the official call."
+      ],
+      "application": [
+        "Postupuj podle oficiální stránky; nic se neodesílá z EUnlocked.",
+        "Follow the official page; nothing is submitted through EUnlocked."
+      ],
+      "level": [
+        "Temporary staff",
+        "Temporary staff"
+      ],
+      "workMode": [
+        "Režim práce ověř u organizátora",
+        "Confirm working arrangements with the organiser"
+      ],
+      "description": [
+        "Oficiální pozice JUST/COM/2026/2088 u European Commission, Brussels, Belgium. Podrobnosti a přihlášení jsou v původní výzvě.",
+        "Official vacancy JUST/COM/2026/2088 at European Commission, Brussels, Belgium. Read the original call for details and application instructions."
+      ],
+      "sourceUrl": "https://eu-careers.europa.eu/jobs/information-resources-manager_en",
+      "sourceName": "EU Careers · JUST/COM/2026/2088",
+      "checkedAt": "2026-11-26",
+      "sourceCheckedAt": "2026-11-26T10:26:00.127Z",
+      "reference": "JUST/COM/2026/2088",
+      "location": "Brussels, Belgium",
+      "contract": "Temporary staff",
+      "jobTitle": "Information Resources Manager",
+      "date": "2026-12-08",
+      "deadlineAt": "2026-12-08T11:00:00.000Z",
+      "deadlineNote": [
+        "Termín z oficiálního zdroje: 8 December 2026, 12:00 (CET)",
+        "Deadline from the official source: 8 December 2026, 12:00 (CET)"
+      ]
+    },
+    {
+      "id": "rss-77359f5fb6bff7ea",
+      "demo": false,
+      "automatic": true,
+      "title": [
+        "Translator",
+        "Translator"
+      ],
+      "org": "European Commission",
+      "city": "Luxembourg",
+      "country": "Luxembourg",
+      "type": "job",
+      "field": "other",
+      "language": "Not specified",
+      "paid": null,
+      "remote": null,
+      "skills": [],
+      "duration": null,
+      "start": [
+        "Viz oficiální výzva",
+        "See official call"
+      ],
+      "pay": [
+        "Částka neuvedena v přebíraných metadatech",
+        "Amount not specified in imported metadata"
+      ],
+      "languageDetails": [
+        "Ověř jazyky a úrovně v úplné výzvě",
+        "Check languages and levels in the full call"
+      ],
+      "eligibility": [
+        "Automaticky převzatý záznam. Úplnou způsobilost ověř v oficiální výzvě.",
+        "Automatically imported record. Verify full eligibility in the official call."
+      ],
+      "application": [
+        "Postupuj podle oficiální stránky; nic se neodesílá z EUnlocked.",
+        "Follow the official page; nothing is submitted through EUnlocked."
+      ],
+      "level": [
+        "Contract staff",
+        "Contract staff"
+      ],
+      "workMode": [
+        "Režim práce ověř u organizátora",
+        "Confirm working arrangements with the organiser"
+      ],
+      "description": [
+        "Oficiální pozice EC-2026-DGT-531074 u European Commission, Luxembourg, Luxembourg. Podrobnosti a přihlášení jsou v původní výzvě.",
+        "Official vacancy EC-2026-DGT-531074 at European Commission, Luxembourg, Luxembourg. Read the original call for details and application instructions."
+      ],
+      "sourceUrl": "https://eu-careers.europa.eu/jobs/translator-1_en",
+      "sourceName": "EU Careers · EC-2026-DGT-531074",
+      "checkedAt": "2026-11-26",
+      "sourceCheckedAt": "2026-11-26T10:26:00.127Z",
+      "reference": "EC-2026-DGT-531074",
+      "location": "Luxembourg, Luxembourg",
+      "contract": "Contract staff",
+      "jobTitle": "Translator",
+      "date": "2026-12-08",
+      "deadlineAt": "2026-12-08T11:00:00.000Z",
+      "deadlineNote": [
+        "Termín z oficiálního zdroje: 8 December 2026, 12:00 (CET)",
+        "Deadline from the official source: 8 December 2026, 12:00 (CET)"
+      ]
+    },
+    {
+      "id": "rss-94c80c8269a4adf8",
+      "demo": false,
+      "automatic": true,
+      "title": [
+        "Seconded national expert (SNE) - Capability Seconded National Expert",
+        "Seconded national expert (SNE) - Capability Seconded National Expert"
+      ],
+      "org": "European Border and Coast Guard Agency (FRONTEX)",
+      "city": "Warsaw",
+      "country": "Poland",
+      "type": "job",
+      "field": "other",
+      "language": "Not specified",
+      "paid": null,
+      "remote": null,
+      "skills": [],
+      "duration": null,
+      "start": [
+        "Viz oficiální výzva",
+        "See official call"
+      ],
+      "pay": [
+        "Částka neuvedena v přebíraných metadatech",
+        "Amount not specified in imported metadata"
+      ],
+      "languageDetails": [
+        "Ověř jazyky a úrovně v úplné výzvě",
+        "Check languages and levels in the full call"
+      ],
+      "eligibility": [
+        "Automaticky převzatý záznam. Úplnou způsobilost ověř v oficiální výzvě.",
+        "Automatically imported record. Verify full eligibility in the official call."
+      ],
+      "application": [
+        "Postupuj podle oficiální stránky; nic se neodesílá z EUnlocked.",
+        "Follow the official page; nothing is submitted through EUnlocked."
+      ],
+      "level": [
+        "Seconded national experts Vacancy link Back EU Careers This site is managed by: Directorate-General for Human Resources and Security Accessibility Discover more on europa.eu Contact the EU Call us 00 800 6 7 8 9 10 11 Use other telephone options Write to us via our contact form Meet us at one of the EU centres Social media Search for EU social media channels Legal Languages on our websites Privacy policy Legal notice Cookies EU institutions and bodies Search all EU institutions and bodies",
+        "Seconded national experts Vacancy link Back EU Careers This site is managed by: Directorate-General for Human Resources and Security Accessibility Discover more on europa.eu Contact the EU Call us 00 800 6 7 8 9 10 11 Use other telephone options Write to us via our contact form Meet us at one of the EU centres Social media Search for EU social media channels Legal Languages on our websites Privacy policy Legal notice Cookies EU institutions and bodies Search all EU institutions and bodies"
+      ],
+      "workMode": [
+        "Režim práce ověř u organizátora",
+        "Confirm working arrangements with the organiser"
+      ],
+      "description": [
+        "Oficiální pozice SNE/2026/13 Transition and Availability Unit u European Border and Coast Guard Agency (FRONTEX), Warsaw, Poland. Podrobnosti a přihlášení jsou v původní výzvě.",
+        "Official vacancy SNE/2026/13 Transition and Availability Unit at European Border and Coast Guard Agency (FRONTEX), Warsaw, Poland. Read the original call for details and application instructions."
+      ],
+      "sourceUrl": "https://eu-careers.europa.eu/jobs/seconded-national-expert-sne-11_en",
+      "sourceName": "EU Careers · SNE/2026/13 Transition and Availability Unit",
+      "checkedAt": "2026-11-26",
+      "sourceCheckedAt": "2026-11-26T10:26:00.127Z",
+      "reference": "SNE/2026/13 Transition and Availability Unit",
+      "location": "Warsaw, Poland",
+      "contract": "Seconded national experts Vacancy link Back EU Careers This site is managed by: Directorate-General for Human Resources and Security Accessibility Discover more on europa.eu Contact the EU Call us 00 800 6 7 8 9 10 11 Use other telephone options Write to us via our contact form Meet us at one of the EU centres Social media Search for EU social media channels Legal Languages on our websites Privacy policy Legal notice Cookies EU institutions and bodies Search all EU institutions and bodies",
+      "jobTitle": "Seconded national expert (SNE) - Capability Seconded National Expert",
+      "date": "2026-12-11",
+      "deadlineAt": "2026-12-11T22:59:00.000Z",
+      "deadlineNote": [
+        "Termín z oficiálního zdroje: 11 December 2026, 23:59 (CET)",
+        "Deadline from the official source: 11 December 2026, 23:59 (CET)"
+      ]
+    },
+    {
+      "id": "rss-86760cc3f33d1fe0",
+      "demo": false,
+      "automatic": true,
+      "title": [
+        "Senior Policy Expert",
+        "Senior Policy Expert"
+      ],
+      "org": "European Banking Authority (EBA)",
+      "city": "Paris",
+      "country": "France",
+      "type": "job",
+      "field": "other",
+      "language": "Not specified",
+      "paid": null,
+      "remote": null,
+      "skills": [],
+      "duration": null,
+      "start": [
+        "Viz oficiální výzva",
+        "See official call"
+      ],
+      "pay": [
+        "Částka neuvedena v přebíraných metadatech",
+        "Amount not specified in imported metadata"
+      ],
+      "languageDetails": [
+        "Ověř jazyky a úrovně v úplné výzvě",
+        "Check languages and levels in the full call"
+      ],
+      "eligibility": [
+        "Automaticky převzatý záznam. Úplnou způsobilost ověř v oficiální výzvě.",
+        "Automatically imported record. Verify full eligibility in the official call."
+      ],
+      "application": [
+        "Postupuj podle oficiální stránky; nic se neodesílá z EUnlocked.",
+        "Follow the official page; nothing is submitted through EUnlocked."
+      ],
+      "level": [
+        "Temporary staff",
+        "Temporary staff"
+      ],
+      "workMode": [
+        "Režim práce ověř u organizátora",
+        "Confirm working arrangements with the organiser"
+      ],
+      "description": [
+        "Oficiální pozice PRSP SRRR TA-56-2026 u European Banking Authority (EBA), Paris, France. Podrobnosti a přihlášení jsou v původní výzvě.",
+        "Official vacancy PRSP SRRR TA-56-2026 at European Banking Authority (EBA), Paris, France. Read the original call for details and application instructions."
+      ],
+      "sourceUrl": "https://eu-careers.europa.eu/jobs/senior-policy-expert_en",
+      "sourceName": "EU Careers · PRSP SRRR TA-56-2026",
+      "checkedAt": "2026-11-26",
+      "sourceCheckedAt": "2026-11-26T10:26:00.127Z",
+      "reference": "PRSP SRRR TA-56-2026",
+      "location": "Paris, France",
+      "contract": "Temporary staff",
+      "jobTitle": "Senior Policy Expert",
+      "date": "2026-12-23",
+      "deadlineAt": "2026-12-23T22:59:00.000Z",
+      "deadlineNote": [
+        "Termín z oficiálního zdroje: 23 December 2026, 23:59 (CET)",
+        "Deadline from the official source: 23 December 2026, 23:59 (CET)"
+      ]
+    },
+    {
+      "id": "rss-14619c45e07965f0",
+      "demo": false,
+      "automatic": true,
+      "title": [
+        "Administrative Agent - Secretary to the Head of Unit",
+        "Administrative Agent - Secretary to the Head of Unit"
+      ],
+      "org": "European Commission",
+      "city": "Brussels",
+      "country": "Belgium",
+      "type": "job",
+      "field": "other",
+      "language": "Not specified",
+      "paid": null,
+      "remote": null,
+      "skills": [],
+      "duration": null,
+      "start": [
+        "Viz oficiální výzva",
+        "See official call"
+      ],
+      "pay": [
+        "Částka neuvedena v přebíraných metadatech",
+        "Amount not specified in imported metadata"
+      ],
+      "languageDetails": [
+        "Ověř jazyky a úrovně v úplné výzvě",
+        "Check languages and levels in the full call"
+      ],
+      "eligibility": [
+        "Automaticky převzatý záznam. Úplnou způsobilost ověř v oficiální výzvě.",
+        "Automatically imported record. Verify full eligibility in the official call."
+      ],
+      "application": [
+        "Postupuj podle oficiální stránky; nic se neodesílá z EUnlocked.",
+        "Follow the official page; nothing is submitted through EUnlocked."
+      ],
+      "level": [
+        "Contract staff",
+        "Contract staff"
+      ],
+      "workMode": [
+        "Režim práce ověř u organizátora",
+        "Confirm working arrangements with the organiser"
+      ],
+      "description": [
+        "Oficiální pozice EC-2026-PMO-240097 u European Commission, Brussels, Belgium. Podrobnosti a přihlášení jsou v původní výzvě.",
+        "Official vacancy EC-2026-PMO-240097 at European Commission, Brussels, Belgium. Read the original call for details and application instructions."
+      ],
+      "sourceUrl": "https://eu-careers.europa.eu/jobs/administrative-agent-31_en",
+      "sourceName": "EU Careers · EC-2026-PMO-240097",
+      "checkedAt": "2026-11-26",
+      "sourceCheckedAt": "2026-11-26T10:26:00.127Z",
+      "reference": "EC-2026-PMO-240097",
+      "location": "Brussels, Belgium",
+      "contract": "Contract staff",
+      "jobTitle": "Administrative Agent - Secretary to the Head of Unit",
+      "date": "2026-12-04",
+      "deadlineAt": "2026-12-04T11:00:00.000Z",
+      "deadlineNote": [
+        "Termín z oficiálního zdroje: 4 December 2026, 12:00 (CET)",
+        "Deadline from the official source: 4 December 2026, 12:00 (CET)"
+      ]
+    },
+    {
+      "id": "rss-e74d79c1a7a72a19",
+      "demo": false,
+      "automatic": true,
+      "title": [
+        "Administrative Assistant",
+        "Administrative Assistant"
+      ],
+      "org": "European Commission",
+      "city": "Brussels",
+      "country": "Belgium",
+      "type": "job",
+      "field": "other",
+      "language": "Not specified",
+      "paid": null,
+      "remote": null,
+      "skills": [],
+      "duration": null,
+      "start": [
+        "Viz oficiální výzva",
+        "See official call"
+      ],
+      "pay": [
+        "Částka neuvedena v přebíraných metadatech",
+        "Amount not specified in imported metadata"
+      ],
+      "languageDetails": [
+        "Ověř jazyky a úrovně v úplné výzvě",
+        "Check languages and levels in the full call"
+      ],
+      "eligibility": [
+        "Automaticky převzatý záznam. Úplnou způsobilost ověř v oficiální výzvě.",
+        "Automatically imported record. Verify full eligibility in the official call."
+      ],
+      "application": [
+        "Postupuj podle oficiální stránky; nic se neodesílá z EUnlocked.",
+        "Follow the official page; nothing is submitted through EUnlocked."
+      ],
+      "level": [
+        "Temporary staff",
+        "Temporary staff"
+      ],
+      "workMode": [
+        "Režim práce ověř u organizátora",
+        "Confirm working arrangements with the organiser"
+      ],
+      "description": [
+        "Oficiální pozice SG/COM/2026/2220 u European Commission, Brussels, Belgium. Podrobnosti a přihlášení jsou v původní výzvě.",
+        "Official vacancy SG/COM/2026/2220 at European Commission, Brussels, Belgium. Read the original call for details and application instructions."
+      ],
+      "sourceUrl": "https://eu-careers.europa.eu/jobs/administrative-assistant-20_en",
+      "sourceName": "EU Careers · SG/COM/2026/2220",
+      "checkedAt": "2026-11-26",
+      "sourceCheckedAt": "2026-11-26T10:26:00.127Z",
+      "reference": "SG/COM/2026/2220",
+      "location": "Brussels, Belgium",
+      "contract": "Temporary staff",
+      "jobTitle": "Administrative Assistant",
+      "date": "2026-12-08",
+      "deadlineAt": "2026-12-08T11:00:00.000Z",
+      "deadlineNote": [
+        "Termín z oficiálního zdroje: 8 December 2026, 12:00 (CET)",
+        "Deadline from the official source: 8 December 2026, 12:00 (CET)"
+      ]
+    },
+    {
+      "id": "rss-88358c13d5ca3aa3",
+      "demo": false,
+      "automatic": true,
+      "title": [
+        "Administrative Assistant - to the Secretary General of the EEAS",
+        "Administrative Assistant - to the Secretary General of the EEAS"
+      ],
+      "org": "European External Action Service (EEAS)",
+      "city": "Brussels",
+      "country": "Belgium",
+      "type": "job",
+      "field": "other",
+      "language": "Not specified",
+      "paid": null,
+      "remote": null,
+      "skills": [],
+      "duration": null,
+      "start": [
+        "Viz oficiální výzva",
+        "See official call"
+      ],
+      "pay": [
+        "Částka neuvedena v přebíraných metadatech",
+        "Amount not specified in imported metadata"
+      ],
+      "languageDetails": [
+        "Ověř jazyky a úrovně v úplné výzvě",
+        "Check languages and levels in the full call"
+      ],
+      "eligibility": [
+        "Automaticky převzatý záznam. Úplnou způsobilost ověř v oficiální výzvě.",
+        "Automatically imported record. Verify full eligibility in the official call."
+      ],
+      "application": [
+        "Postupuj podle oficiální stránky; nic se neodesílá z EUnlocked.",
+        "Follow the official page; nothing is submitted through EUnlocked."
+      ],
+      "level": [
+        "Permanent official",
+        "Permanent official"
+      ],
+      "workMode": [
+        "Režim práce ověř u organizátora",
+        "Confirm working arrangements with the organiser"
+      ],
+      "description": [
+        "Oficiální pozice EEAS 2026/214 HQ (AST) u European External Action Service (EEAS), Brussels, Belgium. Podrobnosti a přihlášení jsou v původní výzvě.",
+        "Official vacancy EEAS 2026/214 HQ (AST) at European External Action Service (EEAS), Brussels, Belgium. Read the original call for details and application instructions."
+      ],
+      "sourceUrl": "https://eu-careers.europa.eu/jobs/administrative-assistant-19_en",
+      "sourceName": "EU Careers · EEAS 2026/214 HQ (AST)",
+      "checkedAt": "2026-11-26",
+      "sourceCheckedAt": "2026-11-26T10:26:00.127Z",
+      "reference": "EEAS 2026/214 HQ (AST)",
+      "location": "Brussels, Belgium",
+      "contract": "Permanent official",
+      "jobTitle": "Administrative Assistant - to the Secretary General of the EEAS",
+      "date": "2026-12-04",
+      "deadlineAt": "2026-12-04T11:00:00.000Z",
+      "deadlineNote": [
+        "Termín z oficiálního zdroje: 4 December 2026, 12:00 (CET)",
+        "Deadline from the official source: 4 December 2026, 12:00 (CET)"
+      ]
+    },
+    {
+      "id": "rss-4e940d37a977a771",
+      "demo": false,
+      "automatic": true,
+      "title": [
+        "Project manager - ARCHITECT",
+        "Project manager - ARCHITECT"
+      ],
+      "org": "European External Action Service (EEAS)",
+      "city": "Brussels",
+      "country": "Belgium",
+      "type": "job",
+      "field": "other",
+      "language": "Not specified",
+      "paid": null,
+      "remote": null,
+      "skills": [],
+      "duration": null,
+      "start": [
+        "Viz oficiální výzva",
+        "See official call"
+      ],
+      "pay": [
+        "Částka neuvedena v přebíraných metadatech",
+        "Amount not specified in imported metadata"
+      ],
+      "languageDetails": [
+        "Ověř jazyky a úrovně v úplné výzvě",
+        "Check languages and levels in the full call"
+      ],
+      "eligibility": [
+        "Automaticky převzatý záznam. Úplnou způsobilost ověř v oficiální výzvě.",
+        "Automatically imported record. Verify full eligibility in the official call."
+      ],
+      "application": [
+        "Postupuj podle oficiální stránky; nic se neodesílá z EUnlocked.",
+        "Follow the official page; nothing is submitted through EUnlocked."
+      ],
+      "level": [
+        "Permanent official",
+        "Permanent official"
+      ],
+      "workMode": [
+        "Režim práce ověř u organizátora",
+        "Confirm working arrangements with the organiser"
+      ],
+      "description": [
+        "Oficiální pozice Architect - Project Manager - EEAS 2026/211 HQ (AS u European External Action Service (EEAS), Brussels, Belgium. Podrobnosti a přihlášení jsou v původní výzvě.",
+        "Official vacancy Architect - Project Manager - EEAS 2026/211 HQ (AS at European External Action Service (EEAS), Brussels, Belgium. Read the original call for details and application instructions."
+      ],
+      "sourceUrl": "https://eu-careers.europa.eu/jobs/project-manager_en",
+      "sourceName": "EU Careers · Architect - Project Manager - EEAS 2026/211 HQ (AS",
+      "checkedAt": "2026-11-26",
+      "sourceCheckedAt": "2026-11-26T10:26:00.127Z",
+      "reference": "Architect - Project Manager - EEAS 2026/211 HQ (AS",
+      "location": "Brussels, Belgium",
+      "contract": "Permanent official",
+      "jobTitle": "Project manager - ARCHITECT",
+      "date": "2026-12-15",
+      "deadlineAt": "2026-12-15T11:00:00.000Z",
+      "deadlineNote": [
+        "Termín z oficiálního zdroje: 15 December 2026, 12:00 (CET)",
+        "Deadline from the official source: 15 December 2026, 12:00 (CET)"
+      ]
+    },
+    {
+      "id": "rss-6c872a6281e8e73e",
+      "demo": false,
+      "automatic": true,
+      "title": [
+        "Linguist agent",
+        "Linguist agent"
+      ],
+      "org": "European Commission",
+      "city": "Luxembourg",
+      "country": "Luxembourg",
+      "type": "job",
+      "field": "other",
+      "language": "Not specified",
+      "paid": null,
+      "remote": null,
+      "skills": [],
+      "duration": null,
+      "start": [
+        "Viz oficiální výzva",
+        "See official call"
+      ],
+      "pay": [
+        "Částka neuvedena v přebíraných metadatech",
+        "Amount not specified in imported metadata"
+      ],
+      "languageDetails": [
+        "Ověř jazyky a úrovně v úplné výzvě",
+        "Check languages and levels in the full call"
+      ],
+      "eligibility": [
+        "Automaticky převzatý záznam. Úplnou způsobilost ověř v oficiální výzvě.",
+        "Automatically imported record. Verify full eligibility in the official call."
+      ],
+      "application": [
+        "Postupuj podle oficiální stránky; nic se neodesílá z EUnlocked.",
+        "Follow the official page; nothing is submitted through EUnlocked."
+      ],
+      "level": [
+        "Temporary staff",
+        "Temporary staff"
+      ],
+      "workMode": [
+        "Režim práce ověř u organizátora",
+        "Confirm working arrangements with the organiser"
+      ],
+      "description": [
+        "Oficiální pozice DGT/COM/2026/2057 u European Commission, Luxembourg, Luxembourg. Podrobnosti a přihlášení jsou v původní výzvě.",
+        "Official vacancy DGT/COM/2026/2057 at European Commission, Luxembourg, Luxembourg. Read the original call for details and application instructions."
+      ],
+      "sourceUrl": "https://eu-careers.europa.eu/jobs/linguist-agent-0_en",
+      "sourceName": "EU Careers · DGT/COM/2026/2057",
+      "checkedAt": "2026-11-26",
+      "sourceCheckedAt": "2026-11-26T10:26:00.127Z",
+      "reference": "DGT/COM/2026/2057",
+      "location": "Luxembourg, Luxembourg",
+      "contract": "Temporary staff",
+      "jobTitle": "Linguist agent",
+      "date": "2026-12-08",
+      "deadlineAt": "2026-12-08T11:00:00.000Z",
+      "deadlineNote": [
+        "Termín z oficiálního zdroje: 8 December 2026, 12:00 (CET)",
+        "Deadline from the official source: 8 December 2026, 12:00 (CET)"
+      ]
+    }
+  ],
+  "lastAttemptAt": "2026-11-26T10:26:00.127Z",
+  "lastSuccessAt": "2026-11-26T10:26:00.127Z",
+  "checks": [
+    {
+      "source": "CCBE · Jobs",
+      "ok": true
+    },
+    {
+      "source": "ECA · Traineeships",
+      "ok": true
+    },
+    {
+      "source": "ECA · AI traineeship call (PDF)",
+      "ok": true
+    },
+    {
+      "source": "CEMR · Vacancy notice (PDF)",
+      "ok": true
+    },
+    {
+      "source": "EU Careers · EC-2026-INTPA-351789",
+      "ok": true
+    },
+    {
+      "source": "EU Careers · VN227",
+      "ok": true
+    },
+    {
+      "source": "EU Careers · EC-2026-JRC-531319",
+      "ok": true
+    },
+    {
+      "source": "EU Careers · EC-2026-JRC-529521",
+      "ok": true
+    },
+    {
+      "source": "EU Careers · EC-2026-JRC-529520",
+      "ok": true
+    },
+    {
+      "source": "EU Careers · EC-2026-JRC-529519",
+      "ok": true
+    },
+    {
+      "source": "EU Careers · EC-2026-JRC-529518",
+      "ok": true
+    },
+    {
+      "source": "EU Careers · EC-2026-JRC-529516",
+      "ok": true
+    },
+    {
+      "source": "EU Careers · EC-2026-JRC-529515",
+      "ok": true
+    },
+    {
+      "source": "EU Careers · EC-2026-JRC-529514",
+      "ok": true
+    },
+    {
+      "source": "EU Careers · EC-2026-JRC-529513",
+      "ok": true
+    }
+  ],
+  "errors": []
+}
