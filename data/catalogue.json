@@ -67,7 +67,7 @@
         "Deadline from the official source: 2 December 2026"
       ],
       "sourceClosed": false,
-      "sourceCheckedAt": "2026-12-11T00:10:14.748Z",
+      "sourceCheckedAt": "2026-12-11T16:24:03.276Z",
       "fetchError": null
     },
     {
@@ -135,7 +135,7 @@
       "fetchError": null,
       "machineSourceUrl": "https://eca.europa.eu/_api/web/lists/getbytitle('Traineeship%20Session')/items",
       "sourceClosed": false,
-      "sourceCheckedAt": "2026-12-11T00:10:14.748Z"
+      "sourceCheckedAt": "2026-12-11T16:24:03.276Z"
     },
     {
       "id": "eca-ai-2027",
@@ -200,7 +200,7 @@
       "demo": false,
       "fetchError": null,
       "sourceClosed": false,
-      "sourceCheckedAt": "2026-12-11T00:10:14.748Z"
+      "sourceCheckedAt": "2026-12-11T16:24:03.276Z"
     },
     {
       "id": "cemr-project-2026",
@@ -264,7 +264,7 @@
       "checkedAt": "2026-11-26",
       "demo": false,
       "sourceClosed": false,
-      "sourceCheckedAt": "2026-12-11T00:10:14.748Z",
+      "sourceCheckedAt": "2026-12-11T16:24:03.276Z",
       "fetchError": null
     },
     {
@@ -394,7 +394,7 @@
       "sourceUrl": "https://eu-careers.europa.eu/jobs/assistant-0_en",
       "sourceName": "EU Careers · VN227",
       "checkedAt": "2026-11-26",
-      "sourceCheckedAt": "2026-12-11T00:10:14.748Z",
+      "sourceCheckedAt": "2026-12-11T16:24:03.276Z",
       "reference": "VN227",
       "location": "Brussels, Belgium",
       "contract": "Temporary staff",
@@ -528,7 +528,7 @@
       "sourceUrl": "https://eu-careers.europa.eu/jobs/project-officer-13_en",
       "sourceName": "EU Careers · EC-2026-JRC-529521",
       "checkedAt": "2026-11-26",
-      "sourceCheckedAt": "2026-12-11T00:10:14.748Z",
+      "sourceCheckedAt": "2026-12-11T16:24:03.276Z",
       "reference": "EC-2026-JRC-529521",
       "location": "Seville, Spain",
       "contract": "Contract staff",
@@ -595,7 +595,7 @@
       "sourceUrl": "https://eu-careers.europa.eu/jobs/project-officer-12_en",
       "sourceName": "EU Careers · EC-2026-JRC-529520",
       "checkedAt": "2026-11-26",
-      "sourceCheckedAt": "2026-12-11T00:10:14.748Z",
+      "sourceCheckedAt": "2026-12-11T16:24:03.276Z",
       "reference": "EC-2026-JRC-529520",
       "location": "Seville, Spain",
       "contract": "Contract staff",
@@ -662,7 +662,7 @@
       "sourceUrl": "https://eu-careers.europa.eu/jobs/project-officer-11_en",
       "sourceName": "EU Careers · EC-2026-JRC-529519",
       "checkedAt": "2026-11-26",
-      "sourceCheckedAt": "2026-12-11T00:10:14.748Z",
+      "sourceCheckedAt": "2026-12-11T16:24:03.276Z",
       "reference": "EC-2026-JRC-529519",
       "location": "Seville, Spain",
       "contract": "Contract staff",
@@ -729,7 +729,7 @@
       "sourceUrl": "https://eu-careers.europa.eu/jobs/project-officer-10_en",
       "sourceName": "EU Careers · EC-2026-JRC-529518",
       "checkedAt": "2026-11-26",
-      "sourceCheckedAt": "2026-12-11T00:10:14.748Z",
+      "sourceCheckedAt": "2026-12-11T16:24:03.276Z",
       "reference": "EC-2026-JRC-529518",
       "location": "Ispra, Italy",
       "contract": "Contract staff",
@@ -796,7 +796,7 @@
       "sourceUrl": "https://eu-careers.europa.eu/jobs/project-officer-9_en",
       "sourceName": "EU Careers · EC-2026-JRC-529516",
       "checkedAt": "2026-11-26",
-      "sourceCheckedAt": "2026-12-11T00:10:14.748Z",
+      "sourceCheckedAt": "2026-12-11T16:24:03.276Z",
       "reference": "EC-2026-JRC-529516",
       "location": "Ispra, Italy",
       "contract": "Contract staff",
@@ -863,7 +863,7 @@
       "sourceUrl": "https://eu-careers.europa.eu/jobs/project-officer-8_en",
       "sourceName": "EU Careers · EC-2026-JRC-529515",
       "checkedAt": "2026-11-26",
-      "sourceCheckedAt": "2026-12-11T00:10:14.748Z",
+      "sourceCheckedAt": "2026-12-11T16:24:03.276Z",
       "reference": "EC-2026-JRC-529515",
       "location": "Ispra, Italy",
       "contract": "Contract staff",
@@ -930,7 +930,7 @@
       "sourceUrl": "https://eu-careers.europa.eu/jobs/project-officer-7_en",
       "sourceName": "EU Careers · EC-2026-JRC-529514",
       "checkedAt": "2026-11-26",
-      "sourceCheckedAt": "2026-12-11T00:10:14.748Z",
+      "sourceCheckedAt": "2026-12-11T16:24:03.276Z",
       "reference": "EC-2026-JRC-529514",
       "location": "Ispra, Italy",
       "contract": "Contract staff",
@@ -997,7 +997,7 @@
       "sourceUrl": "https://eu-careers.europa.eu/jobs/project-officer-6_en",
       "sourceName": "EU Careers · EC-2026-JRC-529513",
       "checkedAt": "2026-11-26",
-      "sourceCheckedAt": "2026-12-11T00:10:14.748Z",
+      "sourceCheckedAt": "2026-12-11T16:24:03.276Z",
       "reference": "EC-2026-JRC-529513",
       "location": "Ispra, Italy",
       "contract": "Contract staff",
@@ -1064,7 +1064,7 @@
       "sourceUrl": "https://eu-careers.europa.eu/jobs/project-officer-5_en",
       "sourceName": "EU Careers · EC-2026-JRC-529512",
       "checkedAt": "2026-11-26",
-      "sourceCheckedAt": "2026-12-11T00:10:14.748Z",
+      "sourceCheckedAt": "2026-12-11T16:24:03.276Z",
       "reference": "EC-2026-JRC-529512",
       "location": "Ispra, Italy",
       "contract": "Contract staff",
@@ -1210,7 +1210,7 @@
         "Deadline from the official source: 11 December 2026, 12:00 (CET)"
       ],
       "sourceClosed": false,
-      "fetchError": null
+      "fetchError": "HTTP 429"
     },
     {
       "id": "rss-94c80c8269a4adf8",
@@ -1265,7 +1265,7 @@
       "sourceUrl": "https://eu-careers.europa.eu/jobs/seconded-national-expert-sne-11_en",
       "sourceName": "EU Careers · SNE/2026/13 Transition and Availability Unit",
       "checkedAt": "2026-11-26",
-      "sourceCheckedAt": "2026-12-11T00:10:14.748Z",
+      "sourceCheckedAt": "2026-12-11T16:24:03.276Z",
       "reference": "SNE/2026/13 Transition and Availability Unit",
       "location": "Warsaw, Poland",
       "contract": "Seconded national experts Vacancy link Back EU Careers This site is managed by: Directorate-General for Human Resources and Security Accessibility Discover more on europa.eu Contact the EU Call us 00 800 6 7 8 9 10 11 Use other telephone options Write to us via our contact form Meet us at one of the EU centres Social media Search for EU social media channels Legal Languages on our websites Privacy policy Legal notice Cookies EU institutions and bodies Search all EU institutions and bodies",
@@ -1332,7 +1332,7 @@
       "sourceUrl": "https://eu-careers.europa.eu/jobs/senior-policy-expert_en",
       "sourceName": "EU Careers · PRSP SRRR TA-56-2026",
       "checkedAt": "2026-11-26",
-      "sourceCheckedAt": "2026-12-11T00:10:14.748Z",
+      "sourceCheckedAt": "2026-12-11T16:24:03.276Z",
       "reference": "PRSP SRRR TA-56-2026",
       "location": "Paris, France",
       "contract": "Temporary staff",
@@ -1411,7 +1411,7 @@
         "Deadline from the official source: 4 December 2026, 12:00 (CET)"
       ],
       "sourceClosed": false,
-      "fetchError": "HTTP 429"
+      "fetchError": "HTTP 403"
     },
     {
       "id": "rss-e74d79c1a7a72a19",
@@ -1545,7 +1545,7 @@
         "Deadline from the official source: 4 December 2026, 12:00 (CET)"
       ],
       "sourceClosed": false,
-      "fetchError": "HTTP 403"
+      "fetchError": "HTTP 429"
     },
     {
       "id": "rss-4e940d37a977a771",
@@ -1600,7 +1600,7 @@
       "sourceUrl": "https://eu-careers.europa.eu/jobs/project-manager_en",
       "sourceName": "EU Careers · Architect - Project Manager - EEAS 2026/211 HQ (AS",
       "checkedAt": "2026-11-26",
-      "sourceCheckedAt": "2026-12-11T00:10:14.748Z",
+      "sourceCheckedAt": "2026-12-11T16:24:03.276Z",
       "reference": "Architect - Project Manager - EEAS 2026/211 HQ (AS",
       "location": "Brussels, Belgium",
       "contract": "Permanent official",
@@ -1679,7 +1679,7 @@
         "Deadline from the official source: 8 December 2026, 12:00 (CET)"
       ],
       "sourceClosed": false,
-      "fetchError": "HTTP 429"
+      "fetchError": "HTTP 403"
     },
     {
       "id": "rss-1237e9ea8c4b1d56",
@@ -1746,7 +1746,7 @@
         "Deadline from the official source: 15 December 2026, 12:00 (CET)"
       ],
       "sourceClosed": false,
-      "fetchError": "HTTP 429"
+      "fetchError": "HTTP 403"
     },
     {
       "id": "rss-4ab0085705bc72f9",
@@ -1801,7 +1801,7 @@
       "sourceUrl": "https://eu-careers.europa.eu/jobs/market-infrastructure-specialist_en",
       "sourceName": "EU Careers · N/A",
       "checkedAt": "2026-11-26",
-      "sourceCheckedAt": "2026-12-11T00:10:14.748Z",
+      "sourceCheckedAt": "2026-12-11T16:24:03.276Z",
       "reference": "N/A",
       "location": "Frankfurt, Germany",
       "contract": "Fixed-term contract",
@@ -2014,7 +2014,7 @@
         "Deadline from the official source: 11 December 2026, 12:00 (CET)"
       ],
       "sourceClosed": false,
-      "fetchError": null
+      "fetchError": "HTTP 429"
     },
     {
       "id": "rss-502a390b403bceec",
@@ -2148,7 +2148,7 @@
         "Deadline from the official source: 1 January 2027, 23:59 (CET)"
       ],
       "sourceClosed": false,
-      "fetchError": null
+      "fetchError": "HTTP 429"
     },
     {
       "id": "rss-2d8ef885303a5d40",
@@ -2215,7 +2215,7 @@
         "Deadline from the official source: 7 January 2027, 11:59 (CET)"
       ],
       "sourceClosed": false,
-      "fetchError": null
+      "fetchError": "HTTP 429"
     },
     {
       "id": "rss-cefe2a0125f7af63",
@@ -2282,7 +2282,7 @@
         "Deadline from the official source: 10 December 2026, 12:00 (CET)"
       ],
       "sourceClosed": false,
-      "fetchError": "HTTP 429"
+      "fetchError": "HTTP 403"
     },
     {
       "id": "rss-17a10c53cb30d212",
@@ -2337,7 +2337,7 @@
       "sourceUrl": "https://eu-careers.europa.eu/jobs/head-sector-1_en",
       "sourceName": "EU Careers · RCT-2026-00080",
       "checkedAt": "2026-11-26",
-      "sourceCheckedAt": "2026-12-11T00:10:14.748Z",
+      "sourceCheckedAt": "2026-12-11T16:24:03.276Z",
       "reference": "RCT-2026-00080",
       "location": "Warsaw, Poland",
       "contract": "Temporary staff",
@@ -2404,7 +2404,7 @@
       "sourceUrl": "https://eu-careers.europa.eu/jobs/campaign-and-communication-expert_en",
       "sourceName": "EU Careers · Cedefop/2026/07/AD",
       "checkedAt": "2026-11-26",
-      "sourceCheckedAt": "2026-12-11T00:10:14.748Z",
+      "sourceCheckedAt": "2026-12-11T16:24:03.276Z",
       "reference": "Cedefop/2026/07/AD",
       "location": "Thessaloniki, Greece",
       "contract": "Temporary staff",
@@ -2471,7 +2471,7 @@
       "sourceUrl": "https://eu-careers.europa.eu/jobs/interpreter-3_en",
       "sourceName": "EU Careers · SCIC/2026/2569 and 2570",
       "checkedAt": "2026-11-26",
-      "sourceCheckedAt": "2026-12-11T00:10:14.748Z",
+      "sourceCheckedAt": "2026-12-11T16:24:03.276Z",
       "reference": "SCIC/2026/2569 and 2570",
       "location": "Brussels, Belgium",
       "contract": "Temporary staff",
@@ -2538,7 +2538,7 @@
       "sourceUrl": "https://eu-careers.europa.eu/jobs/senior-officer_en",
       "sourceName": "EU Careers · ELA/AD/2026/11",
       "checkedAt": "2026-11-26",
-      "sourceCheckedAt": "2026-12-10T04:09:13.995Z",
+      "sourceCheckedAt": "2026-12-11T16:24:03.276Z",
       "reference": "ELA/AD/2026/11",
       "location": "Bratislava, Slovakia",
       "contract": "Temporary staff",
@@ -2549,7 +2549,7 @@
         "Termín z oficiálního zdroje: 18 December 2026, 12:00 (CET)",
         "Deadline from the official source: 18 December 2026, 12:00 (CET)"
       ],
-      "fetchError": "HTTP 429",
+      "fetchError": null,
       "sourceClosed": false
     },
     {
@@ -2617,7 +2617,7 @@
         "Deadline from the official source: 11 December 2026, 12:00 (CET)"
       ],
       "sourceClosed": false,
-      "fetchError": null
+      "fetchError": "HTTP 403"
     },
     {
       "id": "rss-1be5054824aea60e",
@@ -2739,7 +2739,7 @@
       "sourceUrl": "https://eu-careers.europa.eu/jobs/administrative-specialist_en",
       "sourceName": "EU Careers · SRB/AST/2026/001",
       "checkedAt": "2026-11-26",
-      "sourceCheckedAt": "2026-12-11T00:10:14.748Z",
+      "sourceCheckedAt": "2026-12-11T16:24:03.276Z",
       "reference": "SRB/AST/2026/001",
       "location": "Brussels, Belgium",
       "contract": "Temporary staff",
@@ -2952,7 +2952,7 @@
         "Deadline from the official source: 10 December 2026, 12:00 (CET)"
       ],
       "sourceClosed": false,
-      "fetchError": "HTTP 403"
+      "fetchError": "HTTP 429"
     },
     {
       "id": "rss-4eadd89f2e3644dc",
@@ -3019,7 +3019,7 @@
         "Deadline from the official source: 11 December 2026, 12:00 (CET)"
       ],
       "sourceClosed": false,
-      "fetchError": null
+      "fetchError": "HTTP 429"
     },
     {
       "id": "rss-1a0451a1795995ce",
@@ -3153,7 +3153,7 @@
         "Deadline from the official source: 11 December 2026, 12:00 (CET)"
       ],
       "sourceClosed": false,
-      "fetchError": null
+      "fetchError": "HTTP 429"
     },
     {
       "id": "rss-1c898254da7ae8b2",
@@ -3220,7 +3220,7 @@
         "Deadline from the official source: 11 December 2026, 12:00 (CET)"
       ],
       "sourceClosed": false,
-      "fetchError": null
+      "fetchError": "HTTP 429"
     },
     {
       "id": "rss-8a8dca23e1ee58fe",
@@ -3287,7 +3287,7 @@
         "Deadline from the official source: 11 December 2026, 12:00 (CET)"
       ],
       "sourceClosed": false,
-      "fetchError": null
+      "fetchError": "HTTP 429"
     },
     {
       "id": "rss-8071d8262a8c64bd",
@@ -3421,7 +3421,7 @@
         "Deadline from the official source: 11 December 2026, 12:00 (CET)"
       ],
       "sourceClosed": false,
-      "fetchError": null
+      "fetchError": "HTTP 403"
     },
     {
       "id": "rss-1a9d6d16228eb13d",
@@ -3555,7 +3555,7 @@
         "Deadline from the official source: 11 December 2026, 12:00 (CET)"
       ],
       "sourceClosed": false,
-      "fetchError": null
+      "fetchError": "HTTP 429"
     },
     {
       "id": "rss-d72e145de753c052",
@@ -3610,7 +3610,7 @@
       "sourceUrl": "https://eu-careers.europa.eu/jobs/laboratory-technician-scientific-research_en",
       "sourceName": "EU Careers · JRC/COM/2026/2399",
       "checkedAt": "2026-11-27",
-      "sourceCheckedAt": "2026-12-11T00:10:14.748Z",
+      "sourceCheckedAt": "2026-12-11T16:24:03.276Z",
       "reference": "JRC/COM/2026/2399",
       "location": "Petten, Netherlands",
       "contract": "Temporary staff",
@@ -3744,7 +3744,7 @@
       "sourceUrl": "https://eu-careers.europa.eu/jobs/project-officer-airworthiness_en",
       "sourceName": "EU Careers · 084c",
       "checkedAt": "2026-11-27",
-      "sourceCheckedAt": "2026-12-11T00:10:14.748Z",
+      "sourceCheckedAt": "2026-12-11T16:24:03.276Z",
       "reference": "084c",
       "location": "Brussels, Belgium",
       "contract": "Temporary staff",
@@ -3811,7 +3811,7 @@
       "sourceUrl": "https://eu-careers.europa.eu/jobs/administrative-agent-35_en",
       "sourceName": "EU Careers · Contract Agent FG II - EEAS HQ Job nr. 530235",
       "checkedAt": "2026-11-30",
-      "sourceCheckedAt": "2026-12-11T00:10:14.748Z",
+      "sourceCheckedAt": "2026-12-11T16:24:03.276Z",
       "reference": "Contract Agent FG II - EEAS HQ Job nr. 530235",
       "location": "Brussels, Belgium",
       "contract": "Contract staff",
@@ -3878,7 +3878,7 @@
       "sourceUrl": "https://eu-careers.europa.eu/jobs/administative-agent-missions_en",
       "sourceName": "EU Careers · EC-2026-PMO-386940",
       "checkedAt": "2026-12-01",
-      "sourceCheckedAt": "2026-12-11T00:10:14.748Z",
+      "sourceCheckedAt": "2026-12-11T16:24:03.276Z",
       "reference": "EC-2026-PMO-386940",
       "location": "Luxembourg, Luxembourg",
       "contract": "Contract staff",
@@ -3945,7 +3945,7 @@
       "sourceUrl": "https://eu-careers.europa.eu/jobs/it-solution-architect_en",
       "sourceName": "EU Careers · CA FGIV - EEAS HQ - MD-CIVOPSHQ - Job n. 471486",
       "checkedAt": "2026-12-01",
-      "sourceCheckedAt": "2026-12-11T00:10:14.748Z",
+      "sourceCheckedAt": "2026-12-11T16:24:03.276Z",
       "reference": "CA FGIV - EEAS HQ - MD-CIVOPSHQ - Job n. 471486",
       "location": "Brussels, Belgium",
       "contract": "Contract staff",
@@ -4024,7 +4024,7 @@
         "Deadline from the official source: 12 January 2027, 11:59 (CET)"
       ],
       "sourceClosed": false,
-      "fetchError": null
+      "fetchError": "HTTP 429"
     },
     {
       "id": "rss-c13f33480c4072e0",
@@ -4079,7 +4079,7 @@
       "sourceUrl": "https://eu-careers.europa.eu/jobs/policy-officer-22_en",
       "sourceName": "EU Careers · EC-2026-MOVE-520953",
       "checkedAt": "2026-12-01",
-      "sourceCheckedAt": "2026-12-11T00:10:14.748Z",
+      "sourceCheckedAt": "2026-12-11T16:24:03.276Z",
       "reference": "EC-2026-MOVE-520953",
       "location": "Brussels, Belgium",
       "contract": "Contract staff",
@@ -4146,7 +4146,7 @@
       "sourceUrl": "https://eu-careers.europa.eu/jobs/secretary-administrative-agent_en",
       "sourceName": "EU Careers · CA FG II - EEAS HQ - Job no 531239",
       "checkedAt": "2026-12-01",
-      "sourceCheckedAt": "2026-12-11T00:10:14.748Z",
+      "sourceCheckedAt": "2026-12-11T16:24:03.276Z",
       "reference": "CA FG II - EEAS HQ - Job no 531239",
       "location": "Brussels, Belgium",
       "contract": "Contract staff",
@@ -4213,7 +4213,7 @@
       "sourceUrl": "https://eu-careers.europa.eu/jobs/secretary-24_en",
       "sourceName": "EU Careers · Secretary to the Division - Job No. 524515",
       "checkedAt": "2026-12-01",
-      "sourceCheckedAt": "2026-12-11T00:10:14.748Z",
+      "sourceCheckedAt": "2026-12-11T16:24:03.276Z",
       "reference": "Secretary to the Division - Job No. 524515",
       "location": "Brussels, Belgium",
       "contract": "Contract staff",
@@ -4280,7 +4280,7 @@
       "sourceUrl": "https://eu-careers.europa.eu/jobs/psychologist-and-organisational-development-officer_en",
       "sourceName": "EU Careers · CONS/09/2026/TA-AD/ORG.1.E.002",
       "checkedAt": "2026-12-01",
-      "sourceCheckedAt": "2026-12-11T00:10:14.748Z",
+      "sourceCheckedAt": "2026-12-11T16:24:03.276Z",
       "reference": "CONS/09/2026/TA-AD/ORG.1.E.002",
       "location": "Brussels, Belgium",
       "contract": "Temporary staff",
@@ -4414,7 +4414,7 @@
       "sourceUrl": "https://eu-careers.europa.eu/jobs/head-sector-2_en",
       "sourceName": "EU Careers · 26/EJ/07",
       "checkedAt": "2026-12-02",
-      "sourceCheckedAt": "2026-12-11T00:10:14.748Z",
+      "sourceCheckedAt": "2026-12-11T16:24:03.276Z",
       "reference": "26/EJ/07",
       "location": "The Hague, Netherlands",
       "contract": "Temporary staff",
@@ -4481,7 +4481,7 @@
       "sourceUrl": "https://eu-careers.europa.eu/jobs/security-officer-0_en",
       "sourceName": "EU Careers · CA FGIV - EEAS HQ - GII.CRC.3 - Job no 531873",
       "checkedAt": "2026-12-02",
-      "sourceCheckedAt": "2026-12-11T00:10:14.748Z",
+      "sourceCheckedAt": "2026-12-11T16:24:03.276Z",
       "reference": "CA FGIV - EEAS HQ - GII.CRC.3 - Job no 531873",
       "location": "Brussels, Belgium",
       "contract": "Contract staff",
@@ -4548,7 +4548,7 @@
       "sourceUrl": "https://eu-careers.europa.eu/jobs/administrator_en",
       "sourceName": "EU Careers · CJ AP 36/26",
       "checkedAt": "2026-12-02",
-      "sourceCheckedAt": "2026-12-11T00:10:14.748Z",
+      "sourceCheckedAt": "2026-12-11T16:24:03.276Z",
       "reference": "CJ AP 36/26",
       "location": "Luxembourg, Luxembourg",
       "contract": "Temporary staff",
@@ -4627,7 +4627,7 @@
         "Deadline from the official source: 11 December 2026, 12:00 (CET)"
       ],
       "sourceClosed": false,
-      "fetchError": null
+      "fetchError": "HTTP 403"
     },
     {
       "id": "rss-a2dacc29a4d184b1",
@@ -4682,7 +4682,7 @@
       "sourceUrl": "https://eu-careers.europa.eu/jobs/finance-and-contracts-assistant-6_en",
       "sourceName": "EU Careers · EEAS 2026/212 HQ (AST)",
       "checkedAt": "2026-12-02",
-      "sourceCheckedAt": "2026-12-11T00:10:14.748Z",
+      "sourceCheckedAt": "2026-12-11T16:24:03.276Z",
       "reference": "EEAS 2026/212 HQ (AST)",
       "location": "Brussels, Belgium",
       "contract": "Permanent official",
@@ -4749,7 +4749,7 @@
       "sourceUrl": "https://eu-careers.europa.eu/jobs/secretary-33_en",
       "sourceName": "EU Careers · MOVE-COM-2026-2411",
       "checkedAt": "2026-12-03",
-      "sourceCheckedAt": "2026-12-11T00:10:14.748Z",
+      "sourceCheckedAt": "2026-12-11T16:24:03.276Z",
       "reference": "MOVE-COM-2026-2411",
       "location": "Brussels, Belgium",
       "contract": "Temporary staff",
@@ -4816,7 +4816,7 @@
       "sourceUrl": "https://eu-careers.europa.eu/jobs/secretary-unit-3_en",
       "sourceName": "EU Careers · MOVE-COM-2026-2624",
       "checkedAt": "2026-12-03",
-      "sourceCheckedAt": "2026-12-11T00:10:14.748Z",
+      "sourceCheckedAt": "2026-12-11T16:24:03.276Z",
       "reference": "MOVE-COM-2026-2624",
       "location": "Brussels, Belgium",
       "contract": "Temporary staff",
@@ -4883,7 +4883,7 @@
       "sourceUrl": "https://eu-careers.europa.eu/jobs/document-management-agent-1_en",
       "sourceName": "EU Careers · EC-2026-CNECT-533344",
       "checkedAt": "2026-12-03",
-      "sourceCheckedAt": "2026-12-11T00:10:14.748Z",
+      "sourceCheckedAt": "2026-12-11T16:24:03.276Z",
       "reference": "EC-2026-CNECT-533344",
       "location": "Brussels, Belgium",
       "contract": "Contract staff",
@@ -4962,7 +4962,7 @@
         "Deadline from the official source: 7 December 2026, 12:00 (CET)"
       ],
       "sourceClosed": false,
-      "fetchError": "HTTP 403"
+      "fetchError": "HTTP 429"
     },
     {
       "id": "rss-a62af4e83f457c6d",
@@ -5017,7 +5017,7 @@
       "sourceUrl": "https://eu-careers.europa.eu/jobs/programme-manager-eu-policies_en",
       "sourceName": "EU Careers · REGIO/COM/2026/2337",
       "checkedAt": "2026-12-03",
-      "sourceCheckedAt": "2026-12-11T00:10:14.748Z",
+      "sourceCheckedAt": "2026-12-11T16:24:03.276Z",
       "reference": "REGIO/COM/2026/2337",
       "location": "Brussels, Belgium",
       "contract": "Temporary staff",
@@ -5151,7 +5151,7 @@
       "sourceUrl": "https://eu-careers.europa.eu/jobs/hrm-assistant-1_en",
       "sourceName": "EU Careers · HR/COM/2026/2274",
       "checkedAt": "2026-12-03",
-      "sourceCheckedAt": "2026-12-11T00:10:14.748Z",
+      "sourceCheckedAt": "2026-12-11T16:24:03.276Z",
       "reference": "HR/COM/2026/2274",
       "location": "Brussels, Belgium",
       "contract": "Temporary staff",
@@ -5218,7 +5218,7 @@
       "sourceUrl": "https://eu-careers.europa.eu/jobs/secretary-32_en",
       "sourceName": "EU Careers · EC-2026-CNECT-533343",
       "checkedAt": "2026-12-03",
-      "sourceCheckedAt": "2026-12-11T00:10:14.748Z",
+      "sourceCheckedAt": "2026-12-11T16:24:03.276Z",
       "reference": "EC-2026-CNECT-533343",
       "location": "Brussels, Belgium",
       "contract": "Contract staff",
@@ -5285,7 +5285,7 @@
       "sourceUrl": "https://eu-careers.europa.eu/jobs/secretary-31_en",
       "sourceName": "EU Careers · GROW/COM/2026/2438",
       "checkedAt": "2026-12-03",
-      "sourceCheckedAt": "2026-12-11T00:10:14.748Z",
+      "sourceCheckedAt": "2026-12-11T16:24:03.276Z",
       "reference": "GROW/COM/2026/2438",
       "location": "Brussels, Belgium",
       "contract": "Temporary staff",
@@ -5352,7 +5352,7 @@
       "sourceUrl": "https://eu-careers.europa.eu/jobs/social-worker_en",
       "sourceName": "EU Careers · EC-2026-HR-409109",
       "checkedAt": "2026-12-04",
-      "sourceCheckedAt": "2026-12-11T00:10:14.748Z",
+      "sourceCheckedAt": "2026-12-11T16:24:03.276Z",
       "reference": "EC-2026-HR-409109",
       "location": "Brussels, Belgium",
       "contract": "Contract staff",
@@ -5419,7 +5419,7 @@
       "sourceUrl": "https://eu-careers.europa.eu/jobs/policy-officer-24_en",
       "sourceName": "EU Careers · EC-2026-RTD-531774",
       "checkedAt": "2026-12-04",
-      "sourceCheckedAt": "2026-12-11T00:10:14.748Z",
+      "sourceCheckedAt": "2026-12-11T16:24:03.276Z",
       "reference": "EC-2026-RTD-531774",
       "location": "Brussels, Belgium",
       "contract": "Contract staff",
@@ -5486,7 +5486,7 @@
       "sourceUrl": "https://eu-careers.europa.eu/jobs/information-and-communication-officer-campaign-manager_en",
       "sourceName": "EU Careers · EC/2026/INTPA/354648",
       "checkedAt": "2026-12-04",
-      "sourceCheckedAt": "2026-12-11T00:10:14.748Z",
+      "sourceCheckedAt": "2026-12-11T16:24:03.276Z",
       "reference": "EC/2026/INTPA/354648",
       "location": "Brussels, Belgium",
       "contract": "Contract staff",
@@ -5565,7 +5565,7 @@
         "Deadline from the official source: 8 January 2027, 12:00 (CET)"
       ],
       "sourceClosed": false,
-      "fetchError": null
+      "fetchError": "HTTP 429"
     },
     {
       "id": "rss-044bf2db881f34c8",
@@ -5620,7 +5620,7 @@
       "sourceUrl": "https://eu-careers.europa.eu/jobs/it-security-officer-full-stack-developer-0_en",
       "sourceName": "EU Careers · EC-2026-DIGIT-431133",
       "checkedAt": "2026-12-04",
-      "sourceCheckedAt": "2026-12-11T00:10:14.748Z",
+      "sourceCheckedAt": "2026-12-11T16:24:03.276Z",
       "reference": "EC-2026-DIGIT-431133",
       "location": "Brussels, Belgium",
       "contract": "Contract staff",
@@ -5699,7 +5699,7 @@
         "Deadline from the official source: 23 December 2026, 14:00 (CET)"
       ],
       "sourceClosed": false,
-      "fetchError": null
+      "fetchError": "HTTP 429"
     },
     {
       "id": "rss-893ed148cff38eb0",
@@ -5754,7 +5754,7 @@
       "sourceUrl": "https://eu-careers.europa.eu/jobs/policy-officer-23_en",
       "sourceName": "EU Careers · ACER/2026/12",
       "checkedAt": "2026-12-04",
-      "sourceCheckedAt": "2026-12-11T00:10:14.748Z",
+      "sourceCheckedAt": "2026-12-11T16:24:03.276Z",
       "reference": "ACER/2026/12",
       "location": "Ljubljana, Slovenia",
       "contract": "Temporary staff",
@@ -5821,7 +5821,7 @@
       "sourceUrl": "https://eu-careers.europa.eu/jobs/assistant-1_en",
       "sourceName": "EU Careers · AdV CJ 316/26",
       "checkedAt": "2026-12-04",
-      "sourceCheckedAt": "2026-12-11T00:10:14.748Z",
+      "sourceCheckedAt": "2026-12-11T16:24:03.276Z",
       "reference": "AdV CJ 316/26",
       "location": "Luxembourg, Luxembourg",
       "contract": "Permanent official",
@@ -5900,7 +5900,7 @@
         "Deadline from the official source: 18 December 2026, 12:00 (CET)"
       ],
       "sourceClosed": false,
-      "fetchError": null
+      "fetchError": "HTTP 429"
     },
     {
       "id": "rss-a0aed18fe36c5bad",
@@ -5955,7 +5955,7 @@
       "sourceUrl": "https://eu-careers.europa.eu/jobs/policy-officer-25_en",
       "sourceName": "EU Careers · EC-2026-GROW-407730",
       "checkedAt": "2026-12-04",
-      "sourceCheckedAt": "2026-12-11T00:10:14.748Z",
+      "sourceCheckedAt": "2026-12-11T16:24:03.276Z",
       "reference": "EC-2026-GROW-407730",
       "location": "Brussels, Belgium",
       "contract": "Contract staff",
@@ -6022,7 +6022,7 @@
       "sourceUrl": "https://eu-careers.europa.eu/jobs/communication-officer_en",
       "sourceName": "EU Careers · F4E/TA/AD7/2026/0301",
       "checkedAt": "2026-12-04",
-      "sourceCheckedAt": "2026-12-11T00:10:14.748Z",
+      "sourceCheckedAt": "2026-12-11T16:24:03.276Z",
       "reference": "F4E/TA/AD7/2026/0301",
       "location": "Barcelona, Spain",
       "contract": "Temporary staff",
@@ -6089,7 +6089,7 @@
       "sourceUrl": "https://eu-careers.europa.eu/jobs/assistant-deputy-director-general-0_en",
       "sourceName": "EU Careers · TRADE/COM/2026/2404",
       "checkedAt": "2026-12-04",
-      "sourceCheckedAt": "2026-12-11T00:10:14.748Z",
+      "sourceCheckedAt": "2026-12-11T16:24:03.276Z",
       "reference": "TRADE/COM/2026/2404",
       "location": "Brussels, Belgium",
       "contract": "Temporary staff",
@@ -6156,7 +6156,7 @@
       "sourceUrl": "https://eu-careers.europa.eu/jobs/administrative-agent-36_en",
       "sourceName": "EU Careers · SG/COM/2026/2649",
       "checkedAt": "2026-12-04",
-      "sourceCheckedAt": "2026-12-11T00:10:14.748Z",
+      "sourceCheckedAt": "2026-12-11T16:24:03.276Z",
       "reference": "SG/COM/2026/2649",
       "location": "Brussels, Belgium",
       "contract": "Temporary staff",
@@ -6223,7 +6223,7 @@
       "sourceUrl": "https://eu-careers.europa.eu/jobs/secretary-34_en",
       "sourceName": "EU Careers · DG DEFIS/COM/2026/2644",
       "checkedAt": "2026-12-04",
-      "sourceCheckedAt": "2026-12-11T00:10:14.748Z",
+      "sourceCheckedAt": "2026-12-11T16:24:03.276Z",
       "reference": "DG DEFIS/COM/2026/2644",
       "location": "Brussels, Belgium",
       "contract": "Temporary staff",
@@ -6290,7 +6290,7 @@
       "sourceUrl": "https://eu-careers.europa.eu/jobs/legal-officer-15_en",
       "sourceName": "EU Careers · CA FGIV - EEAS HQ - RM.TSO.2 - Job no 338809",
       "checkedAt": "2026-12-04",
-      "sourceCheckedAt": "2026-12-11T00:10:14.748Z",
+      "sourceCheckedAt": "2026-12-11T16:24:03.276Z",
       "reference": "CA FGIV - EEAS HQ - RM.TSO.2 - Job no 338809",
       "location": "Brussels, Belgium",
       "contract": "Contract staff",
@@ -6357,7 +6357,7 @@
       "sourceUrl": "https://eu-careers.europa.eu/jobs/legal-assistant-2_en",
       "sourceName": "EU Careers · EEAS CoI TA2b AST3 SGLD2 job 427262",
       "checkedAt": "2026-12-04",
-      "sourceCheckedAt": "2026-12-11T00:10:14.748Z",
+      "sourceCheckedAt": "2026-12-11T16:24:03.276Z",
       "reference": "EEAS CoI TA2b AST3 SGLD2 job 427262",
       "location": "Brussels, Belgium",
       "contract": "Temporary staff",
@@ -6424,7 +6424,7 @@
       "sourceUrl": "https://eu-careers.europa.eu/jobs/aml-expert_en",
       "sourceName": "EU Careers · AMLA/CA/2026/38",
       "checkedAt": "2026-12-08",
-      "sourceCheckedAt": "2026-12-11T00:10:14.748Z",
+      "sourceCheckedAt": "2026-12-11T16:24:03.276Z",
       "reference": "AMLA/CA/2026/38",
       "location": "Frankfurt, Germany",
       "contract": "Contract staff",
@@ -6491,7 +6491,7 @@
       "sourceUrl": "https://eu-careers.europa.eu/jobs/finance-and-contracts-assistant-7_en",
       "sourceName": "EU Careers · Vacancy number 2026/215 HQ (AST)",
       "checkedAt": "2026-12-08",
-      "sourceCheckedAt": "2026-12-11T00:10:14.748Z",
+      "sourceCheckedAt": "2026-12-11T16:24:03.276Z",
       "reference": "Vacancy number 2026/215 HQ (AST)",
       "location": "Brussels, Belgium",
       "contract": "Permanent official",
@@ -6558,7 +6558,7 @@
       "sourceUrl": "https://eu-careers.europa.eu/jobs/secretary-head-unit-2_en",
       "sourceName": "EU Careers · AGRI/COM/2026/2659",
       "checkedAt": "2026-12-08",
-      "sourceCheckedAt": "2026-12-11T00:10:14.748Z",
+      "sourceCheckedAt": "2026-12-11T16:24:03.276Z",
       "reference": "AGRI/COM/2026/2659",
       "location": "Brussels, Belgium",
       "contract": "Temporary staff",
@@ -6625,7 +6625,7 @@
       "sourceUrl": "https://eu-careers.europa.eu/jobs/support-agent-catering_en",
       "sourceName": "EU Careers · EXPRESSION OF INTEREST - Ref. INLO BRU - Catering",
       "checkedAt": "2026-12-08",
-      "sourceCheckedAt": "2026-12-11T00:10:14.748Z",
+      "sourceCheckedAt": "2026-12-11T16:24:03.276Z",
       "reference": "EXPRESSION OF INTEREST - Ref. INLO BRU - Catering",
       "location": "Brussels, Belgium",
       "contract": "Contract staff",
@@ -6692,7 +6692,7 @@
       "sourceUrl": "https://eu-careers.europa.eu/jobs/assistant-administrative_en",
       "sourceName": "EU Careers · EC-2026-OIB-531769",
       "checkedAt": "2026-12-08",
-      "sourceCheckedAt": "2026-12-11T00:10:14.748Z",
+      "sourceCheckedAt": "2026-12-11T16:24:03.276Z",
       "reference": "EC-2026-OIB-531769",
       "location": "Brussels, Belgium",
       "contract": "Contract staff",
@@ -6759,7 +6759,7 @@
       "sourceUrl": "https://eu-careers.europa.eu/jobs/head-sector-3_en",
       "sourceName": "EU Careers · 26/EJ/08",
       "checkedAt": "2026-12-08",
-      "sourceCheckedAt": "2026-12-11T00:10:14.748Z",
+      "sourceCheckedAt": "2026-12-11T16:24:03.276Z",
       "reference": "26/EJ/08",
       "location": "The Hague, Netherlands",
       "contract": "Temporary staff",
@@ -6826,7 +6826,7 @@
       "sourceUrl": "https://eu-careers.europa.eu/jobs/call-expression-interest-policy-officers_en",
       "sourceName": "EU Careers · DEFIS/COM/2026/2099",
       "checkedAt": "2026-12-08",
-      "sourceCheckedAt": "2026-12-11T00:10:14.748Z",
+      "sourceCheckedAt": "2026-12-11T16:24:03.276Z",
       "reference": "DEFIS/COM/2026/2099",
       "location": "Kyiv, Ukraine",
       "contract": "Temporary staff",
@@ -6893,7 +6893,7 @@
       "sourceUrl": "https://eu-careers.europa.eu/jobs/secretary-director-1_en",
       "sourceName": "EU Careers · HR/COM/2026/2471",
       "checkedAt": "2026-12-08",
-      "sourceCheckedAt": "2026-12-11T00:10:14.748Z",
+      "sourceCheckedAt": "2026-12-11T16:24:03.276Z",
       "reference": "HR/COM/2026/2471",
       "location": "Brussels, Belgium",
       "contract": "Temporary staff",
@@ -6960,7 +6960,7 @@
       "sourceUrl": "https://eu-careers.europa.eu/jobs/policy-officer-26_en",
       "sourceName": "EU Careers · SANTE/COM/2026/2521",
       "checkedAt": "2026-12-08",
-      "sourceCheckedAt": "2026-12-11T00:10:14.748Z",
+      "sourceCheckedAt": "2026-12-11T16:24:03.276Z",
       "reference": "SANTE/COM/2026/2521",
       "location": "Luxembourg, Luxembourg",
       "contract": "Temporary staff",
@@ -7027,7 +7027,7 @@
       "sourceUrl": "https://eu-careers.europa.eu/jobs/secretary-36_en",
       "sourceName": "EU Careers · ENER/COM/2026/2675",
       "checkedAt": "2026-12-08",
-      "sourceCheckedAt": "2026-12-11T00:10:14.748Z",
+      "sourceCheckedAt": "2026-12-11T16:24:03.276Z",
       "reference": "ENER/COM/2026/2675",
       "location": "Brussels, Belgium",
       "contract": "Temporary staff",
@@ -7094,7 +7094,7 @@
       "sourceUrl": "https://eu-careers.europa.eu/jobs/assistant-2_en",
       "sourceName": "EU Careers · AGRI/COM/2026/2391",
       "checkedAt": "2026-12-08",
-      "sourceCheckedAt": "2026-12-11T00:10:14.748Z",
+      "sourceCheckedAt": "2026-12-11T16:24:03.276Z",
       "reference": "AGRI/COM/2026/2391",
       "location": "Brussels, Belgium",
       "contract": "Temporary staff",
@@ -7161,7 +7161,7 @@
       "sourceUrl": "https://eu-careers.europa.eu/jobs/seconded-national-expert-sne-10_en",
       "sourceName": "EU Careers · Seconded National Expert - Intelligence Analyst",
       "checkedAt": "2026-12-08",
-      "sourceCheckedAt": "2026-12-11T00:10:14.748Z",
+      "sourceCheckedAt": "2026-12-11T16:24:03.276Z",
       "reference": "Seconded National Expert - Intelligence Analyst",
       "location": "Warsaw, Poland",
       "contract": "Seconded national experts Vacancy link Back EU Careers This site is managed by: Directorate-General for Human Resources and Security Accessibility Discover more on europa.eu Contact the EU Call us 00 800 6 7 8 9 10 11 Use other telephone options Write to us via our contact form Meet us at one of the EU centres Social media Search for EU social media channels Legal Languages on our websites Privacy policy Legal notice Cookies EU institutions and bodies Search all EU institutions and bodies",
@@ -7228,7 +7228,7 @@
       "sourceUrl": "https://eu-careers.europa.eu/jobs/it-security-assistant-1_en",
       "sourceName": "EU Careers · EEAS/2026/222 HQ (AST)",
       "checkedAt": "2026-12-08",
-      "sourceCheckedAt": "2026-12-10T04:09:13.995Z",
+      "sourceCheckedAt": "2026-12-11T16:24:03.276Z",
       "reference": "EEAS/2026/222 HQ (AST)",
       "location": "Brussels, Belgium",
       "contract": "Permanent official",
@@ -7240,7 +7240,7 @@
         "Deadline from the official source: 8 January 2027, 12:00 (CET)"
       ],
       "sourceClosed": false,
-      "fetchError": "HTTP 429"
+      "fetchError": null
     },
     {
       "id": "rss-2b74a1993b5b8b66",
@@ -7295,7 +7295,7 @@
       "sourceUrl": "https://eu-careers.europa.eu/jobs/secretary-35_en",
       "sourceName": "EU Careers · ECFIN/COM/2026/2646",
       "checkedAt": "2026-12-08",
-      "sourceCheckedAt": "2026-12-11T00:10:14.748Z",
+      "sourceCheckedAt": "2026-12-11T16:24:03.276Z",
       "reference": "ECFIN/COM/2026/2646",
       "location": "Brussels, Belgium",
       "contract": "Temporary staff",
@@ -7362,7 +7362,7 @@
       "sourceUrl": "https://eu-careers.europa.eu/jobs/secretary-38_en",
       "sourceName": "EU Careers · SANTE/COM/2026/2483",
       "checkedAt": "2026-12-09",
-      "sourceCheckedAt": "2026-12-11T00:10:14.748Z",
+      "sourceCheckedAt": "2026-12-11T16:24:03.276Z",
       "reference": "SANTE/COM/2026/2483",
       "location": "Grange, Ireland",
       "contract": "Temporary staff",
@@ -7429,7 +7429,7 @@
       "sourceUrl": "https://eu-careers.europa.eu/jobs/administrative-agent-finance_en",
       "sourceName": "EU Careers · EC-2026-OIB-531766",
       "checkedAt": "2026-12-09",
-      "sourceCheckedAt": "2026-12-11T00:10:14.748Z",
+      "sourceCheckedAt": "2026-12-11T16:24:03.276Z",
       "reference": "EC-2026-OIB-531766",
       "location": "Brussels, Belgium",
       "contract": "Contract staff",
@@ -7496,7 +7496,7 @@
       "sourceUrl": "https://eu-careers.europa.eu/jobs/procurement-officer-0_en",
       "sourceName": "EU Careers · CA FGIV - EEAS HQ - RM.TSO.2 - JOB NO 533240",
       "checkedAt": "2026-12-09",
-      "sourceCheckedAt": "2026-12-11T00:10:14.748Z",
+      "sourceCheckedAt": "2026-12-11T16:24:03.276Z",
       "reference": "CA FGIV - EEAS HQ - RM.TSO.2 - JOB NO 533240",
       "location": "Brussels, Belgium",
       "contract": "Contract staff",
@@ -7563,7 +7563,7 @@
       "sourceUrl": "https://eu-careers.europa.eu/jobs/secretary-37_en",
       "sourceName": "EU Careers · ECFIN/COM/2026/2677",
       "checkedAt": "2026-12-09",
-      "sourceCheckedAt": "2026-12-11T00:10:14.748Z",
+      "sourceCheckedAt": "2026-12-11T16:24:03.276Z",
       "reference": "ECFIN/COM/2026/2677",
       "location": "Brussels, Belgium",
       "contract": "Temporary staff",
@@ -7630,7 +7630,7 @@
       "sourceUrl": "https://eu-careers.europa.eu/jobs/it-business-analyst-assistant-0_en",
       "sourceName": "EU Careers · EC-2026-PMO-532290",
       "checkedAt": "2026-12-09",
-      "sourceCheckedAt": "2026-12-11T00:10:14.748Z",
+      "sourceCheckedAt": "2026-12-11T16:24:03.276Z",
       "reference": "EC-2026-PMO-532290",
       "location": "Brussels, Belgium",
       "contract": "Contract staff",
@@ -7697,7 +7697,7 @@
       "sourceUrl": "https://eu-careers.europa.eu/jobs/facility-management-officer_en",
       "sourceName": "EU Careers · Ref. INLO BRU - Structural Engineer (AD)",
       "checkedAt": "2026-12-10",
-      "sourceCheckedAt": "2026-12-11T00:10:14.748Z",
+      "sourceCheckedAt": "2026-12-11T16:24:03.276Z",
       "reference": "Ref. INLO BRU - Structural Engineer (AD)",
       "location": "Brussels, Belgium",
       "contract": "Temporary staff",
@@ -7764,7 +7764,7 @@
       "sourceUrl": "https://eu-careers.europa.eu/jobs/policy-officer-27_en",
       "sourceName": "EU Careers · Policy Officer - Job No. 465651",
       "checkedAt": "2026-12-10",
-      "sourceCheckedAt": "2026-12-11T00:10:14.748Z",
+      "sourceCheckedAt": "2026-12-11T16:24:03.276Z",
       "reference": "Policy Officer - Job No. 465651",
       "location": "Brussels, Belgium",
       "contract": "Contract staff",
@@ -7831,7 +7831,7 @@
       "sourceUrl": "https://eu-careers.europa.eu/jobs/administrative-support-agent-1_en",
       "sourceName": "EU Careers · FISMA/COM/2026/2684",
       "checkedAt": "2026-12-10",
-      "sourceCheckedAt": "2026-12-11T00:10:14.748Z",
+      "sourceCheckedAt": "2026-12-11T16:24:03.276Z",
       "reference": "FISMA/COM/2026/2684",
       "location": "Brussels, Belgium",
       "contract": "Temporary staff",
@@ -7898,7 +7898,7 @@
       "sourceUrl": "https://eu-careers.europa.eu/jobs/administrative-officer_en",
       "sourceName": "EU Careers · EUAA/2026/CA/008",
       "checkedAt": "2026-12-10",
-      "sourceCheckedAt": "2026-12-11T00:10:14.748Z",
+      "sourceCheckedAt": "2026-12-11T16:24:03.276Z",
       "reference": "EUAA/2026/CA/008",
       "location": "Valletta, Malta",
       "contract": "Contract staff",
@@ -7965,7 +7965,7 @@
       "sourceUrl": "https://eu-careers.europa.eu/jobs/security-officer-1_en",
       "sourceName": "EU Careers · eu-LISA/26/TA/AD5/6.1",
       "checkedAt": "2026-12-10",
-      "sourceCheckedAt": "2026-12-11T00:10:14.748Z",
+      "sourceCheckedAt": "2026-12-11T16:24:03.276Z",
       "reference": "eu-LISA/26/TA/AD5/6.1",
       "location": "Tallinn, Estonia",
       "contract": "Temporary staff",
@@ -8032,7 +8032,7 @@
       "sourceUrl": "https://eu-careers.europa.eu/jobs/policy-coordinator-3_en",
       "sourceName": "EU Careers · MENA/COM/2026/1751",
       "checkedAt": "2026-12-10",
-      "sourceCheckedAt": "2026-12-11T00:10:14.748Z",
+      "sourceCheckedAt": "2026-12-11T16:24:03.276Z",
       "reference": "MENA/COM/2026/1751",
       "location": "Brussels, Belgium",
       "contract": "Temporary staff",
@@ -8099,7 +8099,7 @@
       "sourceUrl": "https://eu-careers.europa.eu/jobs/information-and-communication-assistant-0_en",
       "sourceName": "EU Careers · 529758",
       "checkedAt": "2026-12-11",
-      "sourceCheckedAt": "2026-12-11T00:10:14.748Z",
+      "sourceCheckedAt": "2026-12-11T16:24:03.276Z",
       "reference": "529758",
       "location": "Brussels, Belgium",
       "contract": "Contract staff",
@@ -8109,7 +8109,9 @@
       "deadlineNote": [
         "Termín z oficiálního zdroje: 23 December 2026, 12:00 (CET)",
         "Deadline from the official source: 23 December 2026, 12:00 (CET)"
-      ]
+      ],
+      "sourceClosed": false,
+      "fetchError": null
     },
     {
       "id": "rss-49cd91e176d66675",
@@ -8164,7 +8166,7 @@
       "sourceUrl": "https://eu-careers.europa.eu/jobs/administrative-support-agent-2_en",
       "sourceName": "EU Careers · GROW/COM/2026/2582",
       "checkedAt": "2026-12-11",
-      "sourceCheckedAt": "2026-12-11T00:10:14.748Z",
+      "sourceCheckedAt": "2026-12-11T16:24:03.276Z",
       "reference": "GROW/COM/2026/2582",
       "location": "Luxembourg, Luxembourg",
       "contract": "Temporary staff",
@@ -8174,7 +8176,9 @@
       "deadlineNote": [
         "Termín z oficiálního zdroje: 11 January 2027, 12:00 (CET)",
         "Deadline from the official source: 11 January 2027, 12:00 (CET)"
-      ]
+      ],
+      "sourceClosed": false,
+      "fetchError": null
     },
     {
       "id": "rss-6d0f7fce393359b0",
@@ -8239,7 +8243,8 @@
       "deadlineNote": [
         "Termín z oficiálního zdroje: 23 December 2026, 12:00 (CET)",
         "Deadline from the official source: 23 December 2026, 12:00 (CET)"
-      ]
+      ],
+      "fetchError": "HTTP 429"
     },
     {
       "id": "rss-14be11ca4fc53b65",
@@ -8294,7 +8299,7 @@
       "sourceUrl": "https://eu-careers.europa.eu/jobs/policy-assistant-4_en",
       "sourceName": "EU Careers · EC-2026-TAXUD-532409",
       "checkedAt": "2026-12-11",
-      "sourceCheckedAt": "2026-12-11T00:10:14.748Z",
+      "sourceCheckedAt": "2026-12-11T16:24:03.276Z",
       "reference": "EC-2026-TAXUD-532409",
       "location": "Brussels, Belgium",
       "contract": "Contract staff",
@@ -8304,7 +8309,9 @@
       "deadlineNote": [
         "Termín z oficiálního zdroje: 23 December 2026, 12:00 (CET)",
         "Deadline from the official source: 23 December 2026, 12:00 (CET)"
-      ]
+      ],
+      "sourceClosed": false,
+      "fetchError": null
     },
     {
       "id": "rss-4e0dbf3c9d0443ff",
@@ -8359,7 +8366,7 @@
       "sourceUrl": "https://eu-careers.europa.eu/jobs/desk-assistant-0_en",
       "sourceName": "EU Careers · EEAS 2026/217 HQ (AST)",
       "checkedAt": "2026-12-11",
-      "sourceCheckedAt": "2026-12-11T00:10:14.748Z",
+      "sourceCheckedAt": "2026-12-11T16:24:03.276Z",
       "reference": "EEAS 2026/217 HQ (AST)",
       "location": "Brussels, Belgium",
       "contract": "Permanent official",
@@ -8369,7 +8376,9 @@
       "deadlineNote": [
         "Termín z oficiálního zdroje: 8 January 2027, 12:00 (CET)",
         "Deadline from the official source: 8 January 2027, 12:00 (CET)"
-      ]
+      ],
+      "sourceClosed": false,
+      "fetchError": null
     },
     {
       "id": "rss-74b23a54473724bb",
@@ -8424,7 +8433,7 @@
       "sourceUrl": "https://eu-careers.europa.eu/jobs/team-leader-press-and-media_en",
       "sourceName": "EU Careers · DG/COM/2026/2167",
       "checkedAt": "2026-12-11",
-      "sourceCheckedAt": "2026-12-11T00:10:14.748Z",
+      "sourceCheckedAt": "2026-12-11T16:24:03.276Z",
       "reference": "DG/COM/2026/2167",
       "location": "Berlin, Germany",
       "contract": "Temporary staff",
@@ -8434,7 +8443,9 @@
       "deadlineNote": [
         "Termín z oficiálního zdroje: 15 January 2027, 12:00 (CET)",
         "Deadline from the official source: 15 January 2027, 12:00 (CET)"
-      ]
+      ],
+      "sourceClosed": false,
+      "fetchError": null
     },
     {
       "id": "rss-a9fd75282b656ad0",
@@ -8489,7 +8500,7 @@
       "sourceUrl": "https://eu-careers.europa.eu/jobs/hrm-assistant-2_en",
       "sourceName": "EU Careers · HRM Assistant - CA FGIII - EEAS HQ - Job no 464904",
       "checkedAt": "2026-12-11",
-      "sourceCheckedAt": "2026-12-11T00:10:14.748Z",
+      "sourceCheckedAt": "2026-12-11T16:24:03.276Z",
       "reference": "HRM Assistant - CA FGIII - EEAS HQ - Job no 464904",
       "location": "Brussels, Belgium",
       "contract": "Contract staff",
@@ -8499,7 +8510,9 @@
       "deadlineNote": [
         "Termín z oficiálního zdroje: 11 January 2027, 12:00 (CET)",
         "Deadline from the official source: 11 January 2027, 12:00 (CET)"
-      ]
+      ],
+      "sourceClosed": false,
+      "fetchError": null
     },
     {
       "id": "rss-8cf333579cdb2c7c",
@@ -8554,7 +8567,7 @@
       "sourceUrl": "https://eu-careers.europa.eu/jobs/human-resources-officer_en",
       "sourceName": "EU Careers · ACER-2026-13",
       "checkedAt": "2026-12-11",
-      "sourceCheckedAt": "2026-12-11T00:10:14.748Z",
+      "sourceCheckedAt": "2026-12-11T16:24:03.276Z",
       "reference": "ACER-2026-13",
       "location": "Ljubljana, Slovenia",
       "contract": "Contract staff",
@@ -8564,7 +8577,9 @@
       "deadlineNote": [
         "Termín z oficiálního zdroje: 6 January 2027, 14:00 (CET)",
         "Deadline from the official source: 6 January 2027, 14:00 (CET)"
-      ]
+      ],
+      "sourceClosed": false,
+      "fetchError": null
     },
     {
       "id": "rss-9397aa199e6f3510",
@@ -8619,7 +8634,7 @@
       "sourceUrl": "https://eu-careers.europa.eu/jobs/seconded-national-expert-sne-13_en",
       "sourceName": "EU Careers · SNE/2026/19",
       "checkedAt": "2026-12-11",
-      "sourceCheckedAt": "2026-12-11T00:10:14.748Z",
+      "sourceCheckedAt": "2026-12-11T16:24:03.276Z",
       "reference": "SNE/2026/19",
       "location": "Warsaw, Poland",
       "contract": "Seconded national experts",
@@ -8629,11 +8644,533 @@
       "deadlineNote": [
         "Termín z oficiálního zdroje: 11 January 2027, 23:59 (CET)",
         "Deadline from the official source: 11 January 2027, 23:59 (CET)"
+      ],
+      "sourceClosed": false,
+      "fetchError": null
+    },
+    {
+      "id": "rss-7fde7272503e6427",
+      "demo": false,
+      "automatic": true,
+      "title": [
+        "Secretary - to the Head of Unit",
+        "Secretary - to the Head of Unit"
+      ],
+      "org": "European Commission",
+      "city": "Brussels",
+      "country": "Belgium",
+      "type": "job",
+      "field": "other",
+      "language": "Not specified",
+      "paid": null,
+      "remote": null,
+      "skills": [],
+      "duration": null,
+      "start": [
+        "Viz oficiální výzva",
+        "See official call"
+      ],
+      "pay": [
+        "Částka neuvedena v přebíraných metadatech",
+        "Amount not specified in imported metadata"
+      ],
+      "languageDetails": [
+        "Ověř jazyky a úrovně v úplné výzvě",
+        "Check languages and levels in the full call"
+      ],
+      "eligibility": [
+        "Automaticky převzatý záznam. Úplnou způsobilost ověř v oficiální výzvě.",
+        "Automatically imported record. Verify full eligibility in the official call."
+      ],
+      "application": [
+        "Postupuj podle oficiální stránky; nic se neodesílá z EUnlocked.",
+        "Follow the official page; nothing is submitted through EUnlocked."
+      ],
+      "level": [
+        "Temporary staff",
+        "Temporary staff"
+      ],
+      "workMode": [
+        "Režim práce ověř u organizátora",
+        "Confirm working arrangements with the organiser"
+      ],
+      "description": [
+        "Oficiální pozice AGRI/COM/2026/2710 u European Commission, Brussels, Belgium. Podrobnosti a přihlášení jsou v původní výzvě.",
+        "Official vacancy AGRI/COM/2026/2710 at European Commission, Brussels, Belgium. Read the original call for details and application instructions."
+      ],
+      "sourceUrl": "https://eu-careers.europa.eu/jobs/secretary-head-unit-3_en",
+      "sourceName": "EU Careers · AGRI/COM/2026/2710",
+      "checkedAt": "2026-12-11",
+      "sourceCheckedAt": "2026-12-11T16:24:03.276Z",
+      "reference": "AGRI/COM/2026/2710",
+      "location": "Brussels, Belgium",
+      "contract": "Temporary staff",
+      "jobTitle": "Secretary - to the Head of Unit",
+      "date": "2027-01-04",
+      "deadlineAt": "2027-01-04T11:00:00.000Z",
+      "deadlineNote": [
+        "Termín z oficiálního zdroje: 4 January 2027, 12:00 (CET)",
+        "Deadline from the official source: 4 January 2027, 12:00 (CET)"
+      ]
+    },
+    {
+      "id": "rss-74074d8fd49eb158",
+      "demo": false,
+      "automatic": true,
+      "title": [
+        "Legal Officer",
+        "Legal Officer"
+      ],
+      "org": "European Commission",
+      "city": "Brussels",
+      "country": "Belgium",
+      "type": "job",
+      "field": "other",
+      "language": "Not specified",
+      "paid": null,
+      "remote": null,
+      "skills": [],
+      "duration": null,
+      "start": [
+        "Viz oficiální výzva",
+        "See official call"
+      ],
+      "pay": [
+        "Částka neuvedena v přebíraných metadatech",
+        "Amount not specified in imported metadata"
+      ],
+      "languageDetails": [
+        "Ověř jazyky a úrovně v úplné výzvě",
+        "Check languages and levels in the full call"
+      ],
+      "eligibility": [
+        "Automaticky převzatý záznam. Úplnou způsobilost ověř v oficiální výzvě.",
+        "Automatically imported record. Verify full eligibility in the official call."
+      ],
+      "application": [
+        "Postupuj podle oficiální stránky; nic se neodesílá z EUnlocked.",
+        "Follow the official page; nothing is submitted through EUnlocked."
+      ],
+      "level": [
+        "Contract staff",
+        "Contract staff"
+      ],
+      "workMode": [
+        "Režim práce ověř u organizátora",
+        "Confirm working arrangements with the organiser"
+      ],
+      "description": [
+        "Oficiální pozice EC-2026-EMPL-533493 u European Commission, Brussels, Belgium. Podrobnosti a přihlášení jsou v původní výzvě.",
+        "Official vacancy EC-2026-EMPL-533493 at European Commission, Brussels, Belgium. Read the original call for details and application instructions."
+      ],
+      "sourceUrl": "https://eu-careers.europa.eu/jobs/legal-officer-16_en",
+      "sourceName": "EU Careers · EC-2026-EMPL-533493",
+      "checkedAt": "2026-12-11",
+      "sourceCheckedAt": "2026-12-11T16:24:03.276Z",
+      "reference": "EC-2026-EMPL-533493",
+      "location": "Brussels, Belgium",
+      "contract": "Contract staff",
+      "jobTitle": "Legal Officer",
+      "date": "2027-01-06",
+      "deadlineAt": "2027-01-06T11:00:00.000Z",
+      "deadlineNote": [
+        "Termín z oficiálního zdroje: 6 January 2027, 12:00 (CET)",
+        "Deadline from the official source: 6 January 2027, 12:00 (CET)"
+      ]
+    },
+    {
+      "id": "rss-f4669e6ef781c219",
+      "demo": false,
+      "automatic": true,
+      "title": [
+        "Project Assistant",
+        "Project Assistant"
+      ],
+      "org": "European Commission",
+      "city": "Brussels",
+      "country": "Belgium",
+      "type": "job",
+      "field": "other",
+      "language": "Not specified",
+      "paid": null,
+      "remote": null,
+      "skills": [],
+      "duration": null,
+      "start": [
+        "Viz oficiální výzva",
+        "See official call"
+      ],
+      "pay": [
+        "Částka neuvedena v přebíraných metadatech",
+        "Amount not specified in imported metadata"
+      ],
+      "languageDetails": [
+        "Ověř jazyky a úrovně v úplné výzvě",
+        "Check languages and levels in the full call"
+      ],
+      "eligibility": [
+        "Automaticky převzatý záznam. Úplnou způsobilost ověř v oficiální výzvě.",
+        "Automatically imported record. Verify full eligibility in the official call."
+      ],
+      "application": [
+        "Postupuj podle oficiální stránky; nic se neodesílá z EUnlocked.",
+        "Follow the official page; nothing is submitted through EUnlocked."
+      ],
+      "level": [
+        "Contract staff",
+        "Contract staff"
+      ],
+      "workMode": [
+        "Režim práce ověř u organizátora",
+        "Confirm working arrangements with the organiser"
+      ],
+      "description": [
+        "Oficiální pozice EC-2026-FPI-533491 u European Commission, Brussels, Belgium. Podrobnosti a přihlášení jsou v původní výzvě.",
+        "Official vacancy EC-2026-FPI-533491 at European Commission, Brussels, Belgium. Read the original call for details and application instructions."
+      ],
+      "sourceUrl": "https://eu-careers.europa.eu/jobs/project-assistant_en",
+      "sourceName": "EU Careers · EC-2026-FPI-533491",
+      "checkedAt": "2026-12-11",
+      "sourceCheckedAt": "2026-12-11T16:24:03.276Z",
+      "reference": "EC-2026-FPI-533491",
+      "location": "Brussels, Belgium",
+      "contract": "Contract staff",
+      "jobTitle": "Project Assistant",
+      "date": "2026-12-31",
+      "deadlineAt": "2026-12-31T11:00:00.000Z",
+      "deadlineNote": [
+        "Termín z oficiálního zdroje: 31 December 2026, 12:00 (CET)",
+        "Deadline from the official source: 31 December 2026, 12:00 (CET)"
+      ]
+    },
+    {
+      "id": "rss-7d0605c2948ccb19",
+      "demo": false,
+      "automatic": true,
+      "title": [
+        "Programme Officer",
+        "Programme Officer"
+      ],
+      "org": "European Commission",
+      "city": "Brussels",
+      "country": "Belgium",
+      "type": "job",
+      "field": "other",
+      "language": "Not specified",
+      "paid": null,
+      "remote": null,
+      "skills": [],
+      "duration": null,
+      "start": [
+        "Viz oficiální výzva",
+        "See official call"
+      ],
+      "pay": [
+        "Částka neuvedena v přebíraných metadatech",
+        "Amount not specified in imported metadata"
+      ],
+      "languageDetails": [
+        "Ověř jazyky a úrovně v úplné výzvě",
+        "Check languages and levels in the full call"
+      ],
+      "eligibility": [
+        "Automaticky převzatý záznam. Úplnou způsobilost ověř v oficiální výzvě.",
+        "Automatically imported record. Verify full eligibility in the official call."
+      ],
+      "application": [
+        "Postupuj podle oficiální stránky; nic se neodesílá z EUnlocked.",
+        "Follow the official page; nothing is submitted through EUnlocked."
+      ],
+      "level": [
+        "Contract staff",
+        "Contract staff"
+      ],
+      "workMode": [
+        "Režim práce ověř u organizátora",
+        "Confirm working arrangements with the organiser"
+      ],
+      "description": [
+        "Oficiální pozice EC-2026-FPI-533488 u European Commission, Brussels, Belgium. Podrobnosti a přihlášení jsou v původní výzvě.",
+        "Official vacancy EC-2026-FPI-533488 at European Commission, Brussels, Belgium. Read the original call for details and application instructions."
+      ],
+      "sourceUrl": "https://eu-careers.europa.eu/jobs/programme-officer-2_en",
+      "sourceName": "EU Careers · EC-2026-FPI-533488",
+      "checkedAt": "2026-12-11",
+      "sourceCheckedAt": "2026-12-11T16:24:03.276Z",
+      "reference": "EC-2026-FPI-533488",
+      "location": "Brussels, Belgium",
+      "contract": "Contract staff",
+      "jobTitle": "Programme Officer",
+      "date": "2026-12-23",
+      "deadlineAt": "2026-12-23T11:00:00.000Z",
+      "deadlineNote": [
+        "Termín z oficiálního zdroje: 23 December 2026, 12:00 (CET)",
+        "Deadline from the official source: 23 December 2026, 12:00 (CET)"
+      ]
+    },
+    {
+      "id": "rss-ebd1fdae6b1441d4",
+      "demo": false,
+      "automatic": true,
+      "title": [
+        "International Aid/Cooperation Officer - Country desk",
+        "International Aid/Cooperation Officer - Country desk"
+      ],
+      "org": "European Commission",
+      "city": "Brussels",
+      "country": "Belgium",
+      "type": "job",
+      "field": "other",
+      "language": "Not specified",
+      "paid": null,
+      "remote": null,
+      "skills": [],
+      "duration": null,
+      "start": [
+        "Viz oficiální výzva",
+        "See official call"
+      ],
+      "pay": [
+        "Částka neuvedena v přebíraných metadatech",
+        "Amount not specified in imported metadata"
+      ],
+      "languageDetails": [
+        "Ověř jazyky a úrovně v úplné výzvě",
+        "Check languages and levels in the full call"
+      ],
+      "eligibility": [
+        "Automaticky převzatý záznam. Úplnou způsobilost ověř v oficiální výzvě.",
+        "Automatically imported record. Verify full eligibility in the official call."
+      ],
+      "application": [
+        "Postupuj podle oficiální stránky; nic se neodesílá z EUnlocked.",
+        "Follow the official page; nothing is submitted through EUnlocked."
+      ],
+      "level": [
+        "Contract staff",
+        "Contract staff"
+      ],
+      "workMode": [
+        "Režim práce ověř u organizátora",
+        "Confirm working arrangements with the organiser"
+      ],
+      "description": [
+        "Oficiální pozice EC-2026-INTPA-316307 u European Commission, Brussels, Belgium. Podrobnosti a přihlášení jsou v původní výzvě.",
+        "Official vacancy EC-2026-INTPA-316307 at European Commission, Brussels, Belgium. Read the original call for details and application instructions."
+      ],
+      "sourceUrl": "https://eu-careers.europa.eu/jobs/international-aidcooperation-officer-0_en",
+      "sourceName": "EU Careers · EC-2026-INTPA-316307",
+      "checkedAt": "2026-12-11",
+      "sourceCheckedAt": "2026-12-11T16:24:03.276Z",
+      "reference": "EC-2026-INTPA-316307",
+      "location": "Brussels, Belgium",
+      "contract": "Contract staff",
+      "jobTitle": "International Aid/Cooperation Officer - Country desk",
+      "date": "2027-01-06",
+      "deadlineAt": "2027-01-06T11:00:00.000Z",
+      "deadlineNote": [
+        "Termín z oficiálního zdroje: 6 January 2027, 12:00 (CET)",
+        "Deadline from the official source: 6 January 2027, 12:00 (CET)"
+      ]
+    },
+    {
+      "id": "rss-450b23c545ca7c65",
+      "demo": false,
+      "automatic": true,
+      "title": [
+        "Secretary",
+        "Secretary"
+      ],
+      "org": "European External Action Service (EEAS)",
+      "city": "Brussels",
+      "country": "Belgium",
+      "type": "job",
+      "field": "other",
+      "language": "Not specified",
+      "paid": null,
+      "remote": null,
+      "skills": [],
+      "duration": null,
+      "start": [
+        "Viz oficiální výzva",
+        "See official call"
+      ],
+      "pay": [
+        "Částka neuvedena v přebíraných metadatech",
+        "Amount not specified in imported metadata"
+      ],
+      "languageDetails": [
+        "Ověř jazyky a úrovně v úplné výzvě",
+        "Check languages and levels in the full call"
+      ],
+      "eligibility": [
+        "Automaticky převzatý záznam. Úplnou způsobilost ověř v oficiální výzvě.",
+        "Automatically imported record. Verify full eligibility in the official call."
+      ],
+      "application": [
+        "Postupuj podle oficiální stránky; nic se neodesílá z EUnlocked.",
+        "Follow the official page; nothing is submitted through EUnlocked."
+      ],
+      "level": [
+        "Temporary staff",
+        "Temporary staff"
+      ],
+      "workMode": [
+        "Režim práce ověř u organizátora",
+        "Confirm working arrangements with the organiser"
+      ],
+      "description": [
+        "Oficiální pozice EEAS Call EoI Temporary Agent 2b AST/SC2 u European External Action Service (EEAS), Brussels, Belgium. Podrobnosti a přihlášení jsou v původní výzvě.",
+        "Official vacancy EEAS Call EoI Temporary Agent 2b AST/SC2 at European External Action Service (EEAS), Brussels, Belgium. Read the original call for details and application instructions."
+      ],
+      "sourceUrl": "https://eu-careers.europa.eu/jobs/secretary-40_en",
+      "sourceName": "EU Careers · EEAS Call EoI Temporary Agent 2b AST/SC2",
+      "checkedAt": "2026-12-11",
+      "sourceCheckedAt": "2026-12-11T16:24:03.276Z",
+      "reference": "EEAS Call EoI Temporary Agent 2b AST/SC2",
+      "location": "Brussels, Belgium",
+      "contract": "Temporary staff",
+      "jobTitle": "Secretary",
+      "date": "2027-01-11",
+      "deadlineAt": "2027-01-11T11:00:00.000Z",
+      "deadlineNote": [
+        "Termín z oficiálního zdroje: 11 January 2027, 12:00 (CET)",
+        "Deadline from the official source: 11 January 2027, 12:00 (CET)"
+      ]
+    },
+    {
+      "id": "rss-a1905887d883995b",
+      "demo": false,
+      "automatic": true,
+      "title": [
+        "Director “Investment, growth and structural reforms”",
+        "Director “Investment, growth and structural reforms”"
+      ],
+      "org": "European Commission",
+      "city": "Brussels",
+      "country": "Belgium",
+      "type": "job",
+      "field": "other",
+      "language": "Not specified",
+      "paid": null,
+      "remote": null,
+      "skills": [],
+      "duration": null,
+      "start": [
+        "Viz oficiální výzva",
+        "See official call"
+      ],
+      "pay": [
+        "Částka neuvedena v přebíraných metadatech",
+        "Amount not specified in imported metadata"
+      ],
+      "languageDetails": [
+        "Ověř jazyky a úrovně v úplné výzvě",
+        "Check languages and levels in the full call"
+      ],
+      "eligibility": [
+        "Automaticky převzatý záznam. Úplnou způsobilost ověř v oficiální výzvě.",
+        "Automatically imported record. Verify full eligibility in the official call."
+      ],
+      "application": [
+        "Postupuj podle oficiální stránky; nic se neodesílá z EUnlocked.",
+        "Follow the official page; nothing is submitted through EUnlocked."
+      ],
+      "level": [
+        "Permanent official",
+        "Permanent official"
+      ],
+      "workMode": [
+        "Režim práce ověř u organizátora",
+        "Confirm working arrangements with the organiser"
+      ],
+      "description": [
+        "Oficiální pozice COM/2026/10492 u European Commission, Brussels, Belgium. Podrobnosti a přihlášení jsou v původní výzvě.",
+        "Official vacancy COM/2026/10492 at European Commission, Brussels, Belgium. Read the original call for details and application instructions."
+      ],
+      "sourceUrl": "https://eu-careers.europa.eu/jobs/director-investment-growth-and-structural-reforms_en",
+      "sourceName": "EU Careers · COM/2026/10492",
+      "checkedAt": "2026-12-11",
+      "sourceCheckedAt": "2026-12-11T16:24:03.276Z",
+      "reference": "COM/2026/10492",
+      "location": "Brussels, Belgium",
+      "contract": "Permanent official",
+      "jobTitle": "Director “Investment, growth and structural reforms”",
+      "date": "2027-01-15",
+      "deadlineAt": "2027-01-15T11:00:00.000Z",
+      "deadlineNote": [
+        "Termín z oficiálního zdroje: 15 January 2027, 12:00 (CET)",
+        "Deadline from the official source: 15 January 2027, 12:00 (CET)"
+      ]
+    },
+    {
+      "id": "rss-6834a4e6705bbb6b",
+      "demo": false,
+      "automatic": true,
+      "title": [
+        "Policy Officer",
+        "Policy Officer"
+      ],
+      "org": "European Commission",
+      "city": "Luxembourg",
+      "country": "Luxembourg",
+      "type": "job",
+      "field": "other",
+      "language": "Not specified",
+      "paid": null,
+      "remote": null,
+      "skills": [],
+      "duration": null,
+      "start": [
+        "Viz oficiální výzva",
+        "See official call"
+      ],
+      "pay": [
+        "Částka neuvedena v přebíraných metadatech",
+        "Amount not specified in imported metadata"
+      ],
+      "languageDetails": [
+        "Ověř jazyky a úrovně v úplné výzvě",
+        "Check languages and levels in the full call"
+      ],
+      "eligibility": [
+        "Automaticky převzatý záznam. Úplnou způsobilost ověř v oficiální výzvě.",
+        "Automatically imported record. Verify full eligibility in the official call."
+      ],
+      "application": [
+        "Postupuj podle oficiální stránky; nic se neodesílá z EUnlocked.",
+        "Follow the official page; nothing is submitted through EUnlocked."
+      ],
+      "level": [
+        "Contract staff",
+        "Contract staff"
+      ],
+      "workMode": [
+        "Režim práce ověř u organizátora",
+        "Confirm working arrangements with the organiser"
+      ],
+      "description": [
+        "Oficiální pozice EC-2026-CNECT-532023 u European Commission, Luxembourg, Luxembourg. Podrobnosti a přihlášení jsou v původní výzvě.",
+        "Official vacancy EC-2026-CNECT-532023 at European Commission, Luxembourg, Luxembourg. Read the original call for details and application instructions."
+      ],
+      "sourceUrl": "https://eu-careers.europa.eu/jobs/policy-officer-29_en",
+      "sourceName": "EU Careers · EC-2026-CNECT-532023",
+      "checkedAt": "2026-12-11",
+      "sourceCheckedAt": "2026-12-11T16:24:03.276Z",
+      "reference": "EC-2026-CNECT-532023",
+      "location": "Luxembourg, Luxembourg",
+      "contract": "Contract staff",
+      "jobTitle": "Policy Officer",
+      "date": "2027-01-05",
+      "deadlineAt": "2027-01-05T11:00:00.000Z",
+      "deadlineNote": [
+        "Termín z oficiálního zdroje: 5 January 2027, 12:00 (CET)",
+        "Deadline from the official source: 5 January 2027, 12:00 (CET)"
       ]
     }
   ],
-  "lastAttemptAt": "2026-12-11T00:10:14.748Z",
-  "lastSuccessAt": "2026-12-11T00:10:14.748Z",
+  "lastAttemptAt": "2026-12-11T16:24:03.276Z",
+  "lastSuccessAt": "2026-12-11T16:24:03.276Z",
   "checks": [
     {
       "source": "CCBE · Jobs",
@@ -8705,7 +9242,7 @@
     },
     {
       "source": "EU Careers · EC-2026-DGT-531074",
-      "ok": true
+      "ok": false
     },
     {
       "source": "EU Careers · SNE/2026/13 Transition and Availability Unit",
@@ -8753,7 +9290,7 @@
     },
     {
       "source": "EU Careers · 30-2026-EDPS-CA-HRBA-HR Assistant",
-      "ok": true
+      "ok": false
     },
     {
       "source": "EU Careers · BUDG/COM/2026/2386",
@@ -8761,11 +9298,11 @@
     },
     {
       "source": "EU Careers · GHEDCTP3/2026/TA/06",
-      "ok": true
+      "ok": false
     },
     {
       "source": "EU Careers · eu-LISA/26/CA/FGIII/20.1",
-      "ok": true
+      "ok": false
     },
     {
       "source": "EU Careers · CNECT/COM/2026/2284",
@@ -8785,11 +9322,11 @@
     },
     {
       "source": "EU Careers · ELA/AD/2026/11",
-      "ok": false
+      "ok": true
     },
     {
       "source": "EU Careers · EC-2026-MOVE-501667",
-      "ok": true
+      "ok": false
     },
     {
       "source": "EU Careers · PMO/COM/2026/245",
@@ -8813,7 +9350,7 @@
     },
     {
       "source": "EU Careers · ESTAT/COM/2026/2035",
-      "ok": true
+      "ok": false
     },
     {
       "source": "EU Careers · REGIO/COM/2026/2206",
@@ -8821,15 +9358,15 @@
     },
     {
       "source": "EU Careers · TRADE/COM/2026/2405",
-      "ok": true
+      "ok": false
     },
     {
       "source": "EU Careers · BUDG/COM/2026/2429",
-      "ok": true
+      "ok": false
     },
     {
       "source": "EU Careers · MARE/COM/2026/2435",
-      "ok": true
+      "ok": false
     },
     {
       "source": "EU Careers · EC-2026-EMPL-410323",
@@ -8837,7 +9374,7 @@
     },
     {
       "source": "EU Careers · BUDG/COM/2026/2387",
-      "ok": true
+      "ok": false
     },
     {
       "source": "EU Careers · MARE/COM/2026/2436",
@@ -8845,7 +9382,7 @@
     },
     {
       "source": "EU Careers · EC-2026-OIB-185960",
-      "ok": true
+      "ok": false
     },
     {
       "source": "EU Careers · JRC/COM/2026/2399",
@@ -8873,7 +9410,7 @@
     },
     {
       "source": "EU Careers · F4E/TA/AST4/2026/0300",
-      "ok": true
+      "ok": false
     },
     {
       "source": "EU Careers · EC-2026-MOVE-520953",
@@ -8909,7 +9446,7 @@
     },
     {
       "source": "EU Careers · DG/COM/2026/2493",
-      "ok": true
+      "ok": false
     },
     {
       "source": "EU Careers · EEAS 2026/212 HQ (AST)",
@@ -8965,7 +9502,7 @@
     },
     {
       "source": "EU Careers · ECDC/AST/SC1/2026/DVD-AA",
-      "ok": true
+      "ok": false
     },
     {
       "source": "EU Careers · EC-2026-DIGIT-431133",
@@ -8973,7 +9510,7 @@
     },
     {
       "source": "EU Careers · ACER/2026/11",
-      "ok": true
+      "ok": false
     },
     {
       "source": "EU Careers · ACER/2026/12",
@@ -8985,7 +9522,7 @@
     },
     {
       "source": "EU Careers · EEAS EoI-HQ(AST)-TA2b- AST2-MD-PSD-job nr 302827",
-      "ok": true
+      "ok": false
     },
     {
       "source": "EU Careers · EC-2026-GROW-407730",
@@ -9065,7 +9602,7 @@
     },
     {
       "source": "EU Careers · EEAS/2026/222 HQ (AST)",
-      "ok": false
+      "ok": true
     },
     {
       "source": "EU Careers · ECFIN/COM/2026/2646",
@@ -9114,6 +9651,42 @@
     {
       "source": "EU Careers · MENA/COM/2026/1751",
       "ok": true
+    },
+    {
+      "source": "EU Careers · 529758",
+      "ok": true
+    },
+    {
+      "source": "EU Careers · GROW/COM/2026/2582",
+      "ok": true
+    },
+    {
+      "source": "EU Careers · EEAS 2026/220 HQ (AST/SC)",
+      "ok": false
+    },
+    {
+      "source": "EU Careers · EC-2026-TAXUD-532409",
+      "ok": true
+    },
+    {
+      "source": "EU Careers · EEAS 2026/217 HQ (AST)",
+      "ok": true
+    },
+    {
+      "source": "EU Careers · DG/COM/2026/2167",
+      "ok": true
+    },
+    {
+      "source": "EU Careers · HRM Assistant - CA FGIII - EEAS HQ - Job no 464904",
+      "ok": true
+    },
+    {
+      "source": "EU Careers · ACER-2026-13",
+      "ok": true
+    },
+    {
+      "source": "EU Careers · SNE/2026/19",
+      "ok": true
     }
   ],
   "errors": [
@@ -9130,8 +9703,12 @@
       "message": "HTTP 403"
     },
     {
-      "source": "EU Careers · EC-2026-PMO-240097",
+      "source": "EU Careers · EC-2026-DGT-531074",
       "message": "HTTP 429"
+    },
+    {
+      "source": "EU Careers · EC-2026-PMO-240097",
+      "message": "HTTP 403"
     },
     {
       "source": "EU Careers · SG/COM/2026/2220",
@@ -9139,15 +9716,15 @@
     },
     {
       "source": "EU Careers · EEAS 2026/214 HQ (AST)",
-      "message": "HTTP 403"
+      "message": "HTTP 429"
     },
     {
       "source": "EU Careers · DGT/COM/2026/2057",
-      "message": "HTTP 429"
+      "message": "HTTP 403"
     },
     {
       "source": "EU Careers · EBA TRAINEE 2026 PRSP",
-      "message": "HTTP 429"
+      "message": "HTTP 403"
     },
     {
       "source": "EU Careers · FISMA/COM/2026/2198",
@@ -9158,16 +9735,28 @@
       "message": "HTTP 403"
     },
     {
+      "source": "EU Careers · 30-2026-EDPS-CA-HRBA-HR Assistant",
+      "message": "HTTP 429"
+    },
+    {
       "source": "EU Careers · BUDG/COM/2026/2386",
       "message": "HTTP 429"
     },
     {
-      "source": "EU Careers · CNECT/COM/2026/2284",
+      "source": "EU Careers · GHEDCTP3/2026/TA/06",
       "message": "HTTP 429"
     },
     {
-      "source": "EU Careers · ELA/AD/2026/11",
+      "source": "EU Careers · eu-LISA/26/CA/FGIII/20.1",
       "message": "HTTP 429"
+    },
+    {
+      "source": "EU Careers · CNECT/COM/2026/2284",
+      "message": "HTTP 403"
+    },
+    {
+      "source": "EU Careers · EC-2026-MOVE-501667",
+      "message": "HTTP 403"
     },
     {
       "source": "EU Careers · PMO/COM/2026/245",
@@ -9183,10 +9772,26 @@
     },
     {
       "source": "EU Careers · HERA/COM/2026/2507",
-      "message": "HTTP 403"
+      "message": "HTTP 429"
+    },
+    {
+      "source": "EU Careers · ESTAT/COM/2026/2035",
+      "message": "HTTP 429"
     },
     {
       "source": "EU Careers · REGIO/COM/2026/2206",
+      "message": "HTTP 429"
+    },
+    {
+      "source": "EU Careers · TRADE/COM/2026/2405",
+      "message": "HTTP 429"
+    },
+    {
+      "source": "EU Careers · BUDG/COM/2026/2429",
+      "message": "HTTP 429"
+    },
+    {
+      "source": "EU Careers · MARE/COM/2026/2435",
       "message": "HTTP 429"
     },
     {
@@ -9194,7 +9799,15 @@
       "message": "HTTP 429"
     },
     {
+      "source": "EU Careers · BUDG/COM/2026/2387",
+      "message": "HTTP 403"
+    },
+    {
       "source": "EU Careers · MARE/COM/2026/2436",
+      "message": "HTTP 429"
+    },
+    {
+      "source": "EU Careers · EC-2026-OIB-185960",
       "message": "HTTP 429"
     },
     {
@@ -9202,19 +9815,39 @@
       "message": "HTTP 429"
     },
     {
+      "source": "EU Careers · F4E/TA/AST4/2026/0300",
+      "message": "HTTP 429"
+    },
+    {
       "source": "EU Careers · ECHO/COM/2026/2578",
       "message": "HTTP 429"
     },
     {
-      "source": "EU Careers · CLIMA/COM/2026/526348",
+      "source": "EU Careers · DG/COM/2026/2493",
       "message": "HTTP 403"
+    },
+    {
+      "source": "EU Careers · CLIMA/COM/2026/526348",
+      "message": "HTTP 429"
     },
     {
       "source": "EU Careers · CLIMA/COM/2026/526347",
       "message": "HTTP 429"
     },
     {
-      "source": "EU Careers · EEAS/2026/222 HQ (AST)",
+      "source": "EU Careers · ECDC/AST/SC1/2026/DVD-AA",
+      "message": "HTTP 429"
+    },
+    {
+      "source": "EU Careers · ACER/2026/11",
+      "message": "HTTP 429"
+    },
+    {
+      "source": "EU Careers · EEAS EoI-HQ(AST)-TA2b- AST2-MD-PSD-job nr 302827",
+      "message": "HTTP 429"
+    },
+    {
+      "source": "EU Careers · EEAS 2026/220 HQ (AST/SC)",
       "message": "HTTP 429"
     }
   ]
